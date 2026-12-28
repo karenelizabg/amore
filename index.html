@@ -14,10 +14,39 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=DM+Sans:opsz,wght@9..40,400;9..40,500&family=Pinyon+Script&display=swap">
-<link rel="stylesheet" href="css/estilos.css?v=13">
-<link rel="stylesheet" href="css/invitaciones.css?v=13">
+<link rel="stylesheet" href="css/estilos.css?v=17">
+<link rel="stylesheet" href="css/invitaciones.css?v=17">
+<link rel="stylesheet" href="css/movil.css?v=17">
+<script>
+/* En celular la página empieza como un sobre cerrado (no aparece si se llega a una sección ni con movimiento reducido) */
+if (matchMedia('(max-width:680px) and (prefers-reduced-motion:no-preference)').matches && !location.hash) document.documentElement.classList.add('con-apertura');
+</script>
 </head>
 <body>
+<button type="button" class="apertura" id="apertura" aria-label="Abrir la invitación de Amore">
+  <span class="ap-bolsa"></span><span class="ap-solapa"></span>
+  <span class="ap-marca"><img src="img/logo-marfil.webp" alt="" width="345" height="420">Amore</span>
+  <img class="ap-sello" src="img/sello-amore.webp" alt="" width="410" height="420">
+  <span class="ap-texto">Hay algo especial<br>para ti<small>Toca el sello para abrir</small></span>
+</button>
+<script>
+(function () {
+  var h = document.documentElement, b = document.getElementById('apertura'), t = document.querySelector('meta[name=theme-color]');
+  if (!h.classList.contains('con-apertura')) return b.remove();
+  if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+  t.content = '#4B2028';
+  var abierto = false;
+  function abrir() {
+    if (abierto) return; abierto = true;
+    h.classList.add('abre');
+    setTimeout(function () { t.content = '#F5F0E9'; }, 1700);
+    setTimeout(function () { h.classList.remove('con-apertura', 'abre'); b.remove(); }, 3500);
+  }
+  b.addEventListener('click', abrir);
+  b.addEventListener('touchmove', abrir, { passive: true });
+  setTimeout(abrir, 7000);
+})();
+</script>
 <a class="saltar" href="#contenido">Ir al contenido</a>
 <header class="nav">
   <div class="nav-in">
@@ -65,6 +94,7 @@
   </div>
   <p class="oculto" id="galeria-estado" aria-live="polite"></p>
   <ul class="rejilla" id="rejilla" aria-label="Diseños"></ul>
+  <div class="puntos" aria-hidden="true"></div>
 </section>
 
 <section class="beneficios seccion" id="beneficios">
@@ -118,9 +148,9 @@
     </div>
   </div>
 </dialog>
-<script src="js/config.js?v=13"></script>
-<script src="js/proyectos.js?v=13"></script>
-<script src="js/invitaciones.js?v=13"></script>
-<script src="js/main.js?v=13"></script>
+<script src="js/config.js?v=17"></script>
+<script src="js/proyectos.js?v=17"></script>
+<script src="js/invitaciones.js?v=17"></script>
+<script src="js/main.js?v=17"></script>
 </body>
 </html>
