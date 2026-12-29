@@ -105,7 +105,7 @@ h1{order:1;font-size:clamp(2.15rem,9.8vw,2.9rem);line-height:1.12;margin:.4rem 0
 
 /* ── Paquetes: la misma tabla, más compacta ── */
 .precios{padding-top:6rem;scroll-margin-top:-3rem}
-.comparador{--c2:28%;--c3:30%;margin-inline:-.7rem}
+.comparador{--cab:6.75rem;--c2:28%;--c3:30%;margin-inline:-.7rem}
 .comparador h2{font-size:clamp(2rem,8.9vw,2.6rem)}.comparador-sub{max-width:18rem;margin:.9rem auto 0;font-size:1rem}
 .tabla{margin-top:3.8rem}.c-panel,.c-premium{border-radius:1rem}
 .comparador :is(th,td){padding:.62rem .3rem;font-size:.84rem}.comparador :is(th,td):first-child{padding-left:.9rem}

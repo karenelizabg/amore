@@ -111,16 +111,18 @@ h1{font-size:clamp(2.75rem,4.7vw,4.5rem);line-height:1.09;margin:0 0 1.6rem}
 .precios{position:relative}.precios::before{content:"";position:absolute;inset:0 calc(50% - 50vw);background:var(--blanco);z-index:-1}
 .precios{padding-top:clamp(1.4rem,3svh,4rem)}
 /* Tabla comparativa: panel de línea fina y marco cobre que destaca la Premium */
-.comparador{--c2:27%;--c3:30%;--fina:rgba(196,154,131,.42);max-width:68rem;margin-inline:auto;text-align:center}
+.comparador{--cab:calc(5.2rem + clamp(.4rem,1.2svh,1.1rem) + clamp(.5rem,1.3svh,1.3rem));--c2:27%;--c3:30%;--fina:rgba(196,154,131,.42);max-width:68rem;margin-inline:auto;text-align:center}
 .comparador h2{font-size:clamp(2.1rem,min(3.7vw,6svh),3.25rem)}.comparador-sub{margin-top:.5rem;font-size:1.05rem;color:var(--suave)}
 .tabla{position:relative;margin-top:clamp(2.5rem,5svh,4rem)}
 .c-panel,.c-premium{position:absolute;border:1px solid var(--fina);border-radius:1.3rem}
-.c-panel{inset:0}.c-premium{inset:-1.6rem 0 -.35rem auto;width:var(--c3);background:var(--blanco);border:1.5px solid var(--champagne);box-shadow:0 10px 26px -16px rgba(75,32,40,.22)}
+.c-panel{inset:var(--cab) 0 0}.c-premium{inset:-1.6rem 0 -.35rem auto;width:var(--c3);background:var(--blanco);border:1.5px solid var(--champagne);box-shadow:0 10px 26px -16px rgba(75,32,40,.22)}
 .comparador table{position:relative;width:100%;table-layout:fixed;border-collapse:collapse}
 .comparador :is(th,td){padding:clamp(.2rem,calc(1.7svh - .65rem),.62rem) .8rem;font-weight:400;font-size:.94rem;line-height:1.4;text-align:center;border-top:1px solid var(--fina)}
 .comparador :is(th,td):first-child{padding-left:2rem;text-align:left;border-right:1px solid var(--fina)}
 .comparador :is(th,td):nth-child(2){width:var(--c2)}.comparador :is(th,td):nth-child(3){width:var(--c3)}
 .comparador thead :is(th,td){position:relative;border-top:0;padding-block:clamp(.4rem,1.2svh,1.1rem) clamp(.5rem,1.3svh,1.3rem)}
+/* El encabezado queda abierto: el panel empieza en la primera fila */
+.comparador thead tr{height:var(--cab)}.comparador thead td:first-child{border-right:0}.comparador tbody tr:first-child :is(th,td):not(:last-child){border-top-color:transparent}
 .recomendado{position:absolute;left:50%;top:-.95rem;translate:-50%;padding:.22rem 1rem;border-radius:99px;background:#efe2d6;font-size:.76rem;font-weight:500;line-height:1.45;white-space:nowrap}
 .paquete{display:block;font:400 1.75rem/1.25 var(--titulo)}
 .precio{display:block;margin-top:.15rem;font:400 2.5rem/1.1 var(--titulo);font-variant-numeric:lining-nums;letter-spacing:-.01em}.precio small{font-size:.5em;letter-spacing:.01em}
