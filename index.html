@@ -17,9 +17,9 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=Manrope:wght@400;500&display=swap">
 <!-- Solo para el logotipo (Cinzel) y las invitaciones de muestra dentro de los celulares -->
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=DM+Sans:opsz,wght@9..40,500&family=Pinyon+Script&display=swap">
-<link rel="stylesheet" href="css/estilos.css?v=36">
-<link rel="stylesheet" href="css/invitaciones.css?v=36">
-<link rel="stylesheet" href="css/movil.css?v=36">
+<link rel="stylesheet" href="css/estilos.css?v=40">
+<link rel="stylesheet" href="css/invitaciones.css?v=40">
+<link rel="stylesheet" href="css/movil.css?v=40">
 <script>
 /* En celular la página empieza como un sobre cerrado (no aparece si se llega a una sección ni con movimiento reducido) */
 if (matchMedia('(max-width:680px) and (prefers-reduced-motion:no-preference)').matches && !location.hash) document.documentElement.classList.add('con-apertura');
@@ -53,11 +53,11 @@ if (matchMedia('(max-width:680px) and (prefers-reduced-motion:no-preference)').m
 <a class="saltar" href="#contenido">Ir al contenido</a>
 <header class="nav">
   <div class="nav-in">
-    <a class="marca" href="#inicio" aria-label="Amore, inicio"><img src="img/logo-vino.webp" alt="" width="345" height="420"><span>Amore</span></a>
+    <a class="marca" href="#inicio" aria-label="Amore, inicio"><img src="img/logo-vino.webp" alt="" width="345" height="420"></a>
     <a class="nav-cotizar" href="#" data-wa="general">Cotizar</a>
     <button class="nav-boton" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú"><i></i><i></i></button>
     <nav id="menu" aria-label="Principal">
-      <a href="#inicio">Inicio</a><a href="#invitaciones">Invitaciones</a><a href="#beneficios">Beneficios</a><a href="#precios">Precios</a><a href="#preguntas">Preguntas frecuentes</a>
+      <div class="menu-enlaces"><a href="#inicio">Inicio</a><a href="#invitaciones">Invitaciones</a><a href="#beneficios">Beneficios</a><a href="#precios">Precios</a><a href="#preguntas">Preguntas frecuentes</a></div>
       <a class="boton" href="#" data-wa="general">Cotizar invitación</a>
     </nav>
   </div>
@@ -68,7 +68,7 @@ if (matchMedia('(max-width:680px) and (prefers-reduced-motion:no-preference)').m
   <div class="hero-texto">
     <h1>Invitaciones digitales para celebrar tu historia</h1>
     <p class="hero-sub">Creamos invitaciones digitales únicas, diseñadas a tu medida y desarrolladas especialmente para tu evento.</p>
-    <div class="acciones"><a class="boton" href="#invitaciones">Ver invitaciones</a><a class="enlace" href="#" data-wa="general">Cotizar por WhatsApp</a></div>
+    <div class="acciones"><a class="boton" href="#invitaciones">Ver invitaciones<svg class="flecha" viewBox="0 0 28 10" aria-hidden="true"><path d="M0 5h26M22 1l4 4-4 4"/></svg></a><a class="enlace" href="#" data-wa="general">Cotizar por WhatsApp</a></div>
   </div>
   <div class="suite" role="img" aria-label="La invitación de boda de Kary y Marce y una de revelación de género, que salen de un sobre color vino sellado con el logotipo de Amore">
     <div class="sobre-solapa"><i></i></div>
@@ -200,9 +200,9 @@ if (matchMedia('(max-width:680px) and (prefers-reduced-motion:no-preference)').m
     </div>
   </div>
 </dialog>
-<script src="js/config.js?v=36"></script>
-<script src="js/proyectos.js?v=36"></script>
-<script src="js/invitaciones.js?v=36"></script>
-<script src="js/main.js?v=36"></script>
+<script src="js/config.js?v=40"></script>
+<script src="js/proyectos.js?v=40"></script>
+<script src="js/invitaciones.js?v=40"></script>
+<script src="js/main.js?v=40"></script>
 </body>
 </html>
