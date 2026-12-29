@@ -8,7 +8,9 @@
 @media(min-width:681px){
 .rejilla {
   --hueco: clamp(1.6rem,6vw,6.5rem);
-  --pieza: min(18.5rem,calc((min(100vw,1560px) - 2*var(--margen) - 2*var(--hueco) - 1rem)/3),max(12rem,calc((100svh - 17rem)*.476)));
+  --libre: calc(min(100vw,1560px) - 2 * var(--margen));
+  --ancho: calc((var(--libre) - 2 * var(--hueco) - 1rem) / 3);
+  --pieza: min(18.5rem, var(--ancho), max(12rem, calc((100svh - 17rem) * .476)));
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
