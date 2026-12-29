@@ -53,24 +53,27 @@ h1{font-size:clamp(2.75rem,4.5vw,4.5rem);line-height:1.1;letter-spacing:-.015em;
 @keyframes flota{from{translate:0 3px}to{translate:0 -6px}}
 /* Sobre abierto: solapa levantada + interior forrado (detrás de los celulares) y bolsa (delante).
    El doblez está al 55.2 % de la suite, que es el 45.5 % de esta capa. */
+.suite{--solapa:#4b2028;--lado:#54252e;--frente:#5c2a34}
 .sobre-solapa,.sobre-frente i,.bolsa{--papel:url(../img/papel.webp) center/420px}
 .sobre-solapa{position:absolute;inset:17.8% 0 0;z-index:-1;filter:drop-shadow(0 2px 10px rgba(75,32,40,.12))}
-.sobre-solapa::before,.sobre-solapa i{content:"";position:absolute;inset:0;background:#4b2028 var(--papel);background-blend-mode:multiply;clip-path:polygon(0 99%,0 45.5%,45.5% 3.1%,48% .9%,50% .3%,52% .9%,54.5% 3.1%,100% 45.5%,100% 99%)}
+.sobre-solapa::before,.sobre-solapa i{content:"";position:absolute;inset:0;background:var(--solapa) var(--papel);background-blend-mode:multiply;clip-path:polygon(0 99%,0 45.5%,45.5% 3.1%,48% .9%,50% .3%,52% .9%,54.5% 3.1%,100% 45.5%,100% 99%)}
 .sobre-solapa i{background:linear-gradient(transparent 38%,rgba(75,32,40,.28) 45.4%,rgba(45,14,20,.72) 45.6%,rgba(75,32,40,.4) 62%),var(--beige) url(../img/papel-flores.webp) center/300px;background-blend-mode:normal,multiply;clip-path:polygon(3.4% 99%,3.4% 45.5%,46.5% 5.5%,48.5% 4%,50% 3.6%,51.5% 4%,53.5% 5.5%,96.6% 45.5%,96.6% 99%)}
 .sobre-frente{position:absolute;inset:55.2% 0 0;filter:drop-shadow(0 -1px 0 rgba(214,176,156,.6)) drop-shadow(0 -2px 6px rgba(20,5,8,.4)) drop-shadow(0 18px 28px rgba(75,32,40,.16))}
 .sobre-frente i,.bolsa{position:absolute;inset:0}
-.lado{background:linear-gradient(rgba(255,235,225,.07),transparent 45%),#54252e var(--papel);background-blend-mode:normal,multiply}
+.lado{background:linear-gradient(rgba(255,235,225,.07),transparent 45%),var(--lado) var(--papel);background-blend-mode:normal,multiply}
 .lado.izq{clip-path:polygon(0 0,53% 40%,53% 45%,0 100%)}.lado.der{clip-path:polygon(100% 0,47% 40%,47% 45%,100% 100%)}
 .bolsa{background:none!important;filter:drop-shadow(0 -2px 4px rgba(30,8,12,.4))}
-.bolsa i{background:#5c2a34 var(--papel);background-blend-mode:multiply;clip-path:polygon(0 100%,45% 37.8%,48% 35.2%,50% 34.7%,52% 35.2%,55% 37.8%,100% 100%)}
+.bolsa i{background:var(--frente) var(--papel);background-blend-mode:multiply;clip-path:polygon(0 100%,45% 37.8%,48% 35.2%,50% 34.7%,52% 35.2%,55% 37.8%,100% 100%)}
 .suite-sello{position:absolute;width:15.5%;left:42.25%;top:65.4%;filter:drop-shadow(0 3px 4px rgba(20,5,8,.35))}
-/* Entrada: el texto aparece por partes y los celulares salen del sobre (en celular la hace la apertura, en movil.css) */
+/* Entrada: el texto aparece por partes y la papelería se va colocando sobre la mesa (en celular la hace la apertura, en movil.css) */
 @media(min-width:681px){
 .nav{animation:aparece 1.2s .1s var(--curva) backwards}
-.hero h1,.hero-sub,.acciones,.suite{animation:asoma 1.3s .2s var(--curva) backwards}.hero-sub{animation-delay:.38s}.acciones{animation-delay:.52s}.suite{animation-delay:.15s}
-.suite-cel{animation:sale-sobre 1.8s .55s var(--curva) backwards}.suite-cel--xv{animation-delay:.72s}
-.suite-sello{animation:aparece 1.1s .9s var(--curva) backwards}
+.hero h1,.hero-sub,.acciones{animation:asoma 1.3s .2s var(--curva) backwards}.hero-sub{animation-delay:.38s}.acciones{animation-delay:.52s}
+.mesa-in>*{animation:posa 1.4s calc(.2s + var(--o,0)*.11s) var(--curva) backwards}
 }
+.mesa-in>:nth-child(2){--o:2}.mesa-in>:nth-child(3){--o:3}.mesa-in>:nth-child(4){--o:1}.mesa-in>:nth-child(5){--o:4}.mesa-in>:nth-child(6){--o:3}.mesa-in>:nth-child(7){--o:5}.mesa-in>:nth-child(8){--o:5}.mesa-in>:nth-child(9){--o:6}
+@keyframes posa{from{opacity:0;translate:0 4cqw;scale:.97}}
+.suite.visto .suite-cel{animation:sale-sobre 1.8s .3s var(--curva) backwards}.suite.visto .suite-cel--xv{animation-delay:.47s}
 @keyframes aparece{from{opacity:0}}
 @keyframes asoma{from{opacity:0;transform:translateY(1.4rem)}}
 @keyframes sale-sobre{from{translate:0 26%;rotate:0deg}}
@@ -79,7 +82,30 @@ h1{font-size:clamp(2.75rem,4.5vw,4.5rem);line-height:1.1;letter-spacing:-.015em;
 
 /* Eventos */
 .eventos{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(2.5rem,6vw,6.5rem);align-items:center}
-.eventos-foto{position:relative;aspect-ratio:4/5;max-height:46rem;width:100%}.eventos-foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+/* Mesa de papelería: todo se mide en cqw, así la composición escala completa */
+.mesa{container-type:inline-size;width:min(100%,40rem,calc((100svh - 9rem)/1.12));margin-inline:auto}
+.mesa-in{position:relative;aspect-ratio:1/1.12;isolation:isolate}.mesa i{font-style:normal}.mesa-in>*{position:absolute;display:block}
+.m-ovalo{inset:3% 11% 4%;border-radius:50%;background:#5a2a33 url(../img/papel.webp) center/420px;background-blend-mode:multiply;box-shadow:0 2cqw 4cqw -1.5cqw rgba(75,32,40,.35)}
+.m-ovalo::after{content:"";position:absolute;inset:2cqw;border:1px solid rgba(214,176,156,.5);border-radius:50%}
+.m-disco{width:37cqw;aspect-ratio:1;right:2%;top:27%;border-radius:50%;background:radial-gradient(circle,transparent 36%,rgba(255,255,255,.05) 37% 68%,transparent 69%),conic-gradient(from 20deg,transparent 0 8%,rgba(255,255,255,.13) 13%,transparent 19% 56%,rgba(255,255,255,.11) 63%,transparent 70%),repeating-radial-gradient(circle,#1d1517 0 .32cqw,#2a2022 .36cqw .5cqw);box-shadow:0 1.2cqw 2.4cqw rgba(30,8,12,.4)}
+.m-disco::before{content:"";position:absolute;inset:32%;border-radius:50%;background:#6d3340}.m-disco img{position:absolute;inset:0;margin:auto;width:4.6cqw}
+.m-carta{left:26%;top:13.5%;width:48cqw;height:73cqw;padding:13cqw 3cqw 0;text-align:center;color:#5b3a3f;background:#fdf9f3 url(../img/papel.webp) center/300px;background-blend-mode:soft-light;box-shadow:0 0 0 1px rgba(196,154,131,.16),0 1.6cqw 3.4cqw rgba(30,8,12,.32)}
+.m-carta::before{content:"";position:absolute;inset:1.6cqw;border:1px solid rgba(196,154,131,.4)}
+.m-encaje{position:absolute;left:0;right:0;top:0;height:5.48cqw;background:url(../img/encaje.webp) center/100% 100%;rotate:180deg;filter:drop-shadow(0 -.25cqw .3cqw rgba(75,32,40,.28))}.m-encaje--pie{top:auto;bottom:0;rotate:none}
+.m-carta p{position:relative;font:500 2cqw/1.75 'Cinzel',serif;letter-spacing:.09em;text-transform:uppercase}
+.m-carta b{position:relative;display:block;margin:4cqw 0 4.4cqw;font:400 9.6cqw/1 'Pinyon Script',cursive;color:#6d3340}.m-carta b span{display:block;margin:.6cqw 0;font-size:5.4cqw}
+.m-tira{left:5%;top:19%;width:21cqw;padding:1.6cqw 1.6cqw 4cqw;display:grid;gap:1.3cqw;rotate:-6deg;background:#fcf8f1;box-shadow:0 1.4cqw 3cqw rgba(30,8,12,.32)}
+.m-tira i{aspect-ratio:1/.92;background:url(../img/foto-boda.webp) 50% 38%/330%;filter:grayscale(1) sepia(.12) contrast(1.04) brightness(1.18)}
+.m-tira i:nth-child(2){background-size:150%;background-position:48% 62%}.m-tira i:nth-child(3){background-size:230%;background-position:62% 48%}.m-tira i:nth-child(4){background-size:112%;background-position:50% 88%}
+/* Corazón y alcatraces en vino: el mismo recorte, teñido y con su propia silueta como máscara */
+.m-corazon,.m-flor{filter:drop-shadow(0 1cqw 1.4cqw rgba(30,8,12,.36))}
+.m-corazon::before,.m-flor--vino::before,.m-flor--vino2::before{content:"";position:absolute;inset:0;background:var(--img) center/100% 100%,#7a2a3a;background-blend-mode:multiply;-webkit-mask:var(--img) center/100% 100%;mask:var(--img) center/100% 100%}
+.m-corazon{--img:url(../img/corazon-encaje.webp);right:5%;bottom:3%;width:37cqw;aspect-ratio:700/643;rotate:5deg;display:grid!important;place-items:center}
+.m-corazon span{position:relative;margin-top:-4cqw;font:500 3.5cqw/1 'Cinzel',serif;letter-spacing:.08em;color:#f7ebe1}
+.m-flor--vino,.m-flor--vino2{--img:url(../img/alcatraz.webp);aspect-ratio:700/694}.m-flor--vino::before,.m-flor--vino2::before{background-color:#97394c;filter:contrast(1.3) saturate(.62) brightness(.98)}
+.m-flor--vino{left:0;top:1%;width:29cqw;rotate:-14deg}.m-flor--vino2{right:-1%;bottom:31%;width:21cqw;rotate:78deg}
+.m-flor--blanca{left:1%;bottom:1%;width:27cqw;aspect-ratio:560/1024;rotate:-24deg;background:url(../img/nube-flor.webp) center/contain no-repeat}
+.m-flor--rama{left:20%;bottom:-1%;width:22cqw;aspect-ratio:458/900;rotate:-34deg;background:url(../img/lisianthus.webp) center/contain no-repeat}
 .eventos-intro{margin-top:1.4rem;color:var(--suave);font-size:1.05rem}
 .eventos-lista{margin-top:2.2rem;border-top:1px solid var(--linea)}
 .eventos-lista li{padding:.85rem 0;border-bottom:1px solid var(--linea)}
@@ -224,8 +250,8 @@ h1{font-size:clamp(2.75rem,4.5vw,4.5rem);line-height:1.1;letter-spacing:-.015em;
 .beneficios{grid-template-columns:1fr}.beneficios-cab img{display:none}
 }
 @media(max-width:860px){
-.hero{grid-template-columns:1fr;padding-top:6.5rem;min-height:0;gap:2.5rem}.suite{width:min(100%,32rem)}
-.eventos{grid-template-columns:1fr}.eventos-foto{aspect-ratio:1/1.05}
+.hero{grid-template-columns:1fr;padding-top:6.5rem;min-height:0;gap:2.5rem}.suite,.mesa{width:min(100%,32rem)}
+.eventos{grid-template-columns:1fr}
 .proceso ol{grid-template-columns:1fr 1fr;gap:3rem 0}.proceso li:nth-child(2)>span::after{display:none}
 .preguntas{grid-template-columns:1fr}
 .visor-in{grid-template-columns:1fr}.visor-escena .phone{width:min(74%,17rem)}.visor-cerrar{position:sticky;grid-row:1;justify-self:end;margin:.4rem .4rem -3.15rem;top:.4rem;right:auto;background:var(--marfil)}
@@ -240,7 +266,7 @@ h1{font-size:clamp(2.75rem,4.5vw,4.5rem);line-height:1.1;letter-spacing:-.015em;
 .nav-cotizar{display:inline-flex;align-items:center;min-height:2.75rem;margin-left:auto;margin-right:.7rem;padding:0 1.05rem;border-radius:.45rem;background:var(--vino);color:var(--marfil);font-weight:500;font-size:.88rem;text-decoration:none}.menu-abierto .nav-cotizar{visibility:hidden}
 }
 @media(max-width:860px){
-.eventos{gap:0}.eventos-texto{display:contents}.eventos-foto{order:1;margin-top:2rem;aspect-ratio:1/1}.eventos-lista{order:2;margin-top:1.2rem}
+.eventos{gap:0}.eventos-texto{display:contents}.eventos-lista{order:2;margin-top:1.2rem}
 .nav-in{padding-block:.6rem}
 }
 @media(max-width:680px){

@@ -17,9 +17,9 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=Manrope:wght@400;500&display=swap">
 <!-- Solo para el logotipo (Cinzel) y las invitaciones de muestra dentro de los celulares -->
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=DM+Sans:opsz,wght@9..40,500&family=Pinyon+Script&display=swap">
-<link rel="stylesheet" href="css/estilos.css?v=40">
-<link rel="stylesheet" href="css/invitaciones.css?v=40">
-<link rel="stylesheet" href="css/movil.css?v=40">
+<link rel="stylesheet" href="css/estilos.css?v=44">
+<link rel="stylesheet" href="css/invitaciones.css?v=44">
+<link rel="stylesheet" href="css/movil.css?v=44">
 <script>
 /* En celular la página empieza como un sobre cerrado (no aparece si se llega a una sección ni con movimiento reducido) */
 if (matchMedia('(max-width:680px) and (prefers-reduced-motion:no-preference)').matches && !location.hash) document.documentElement.classList.add('con-apertura');
@@ -70,17 +70,29 @@ if (matchMedia('(max-width:680px) and (prefers-reduced-motion:no-preference)').m
     <p class="hero-sub">Creamos invitaciones digitales únicas, diseñadas a tu medida y desarrolladas especialmente para tu evento.</p>
     <div class="acciones"><a class="boton" href="#invitaciones">Ver invitaciones<svg class="flecha" viewBox="0 0 28 10" aria-hidden="true"><path d="M0 5h26M22 1l4 4-4 4"/></svg></a><a class="enlace" href="#" data-wa="general">Cotizar por WhatsApp</a></div>
   </div>
-  <div class="suite" role="img" aria-label="La invitación de boda de Kary y Marce y una de revelación de género, que salen de un sobre color vino sellado con el logotipo de Amore">
+  <div class="mesa" role="img" aria-label="Papelería de boda de muestra: una invitación con encaje, una tira de fotografías, un disco, un corazón de encaje con la fecha y alcatraces">
+    <div class="mesa-in">
+      <i class="m-ovalo"></i>
+      <i class="m-disco"><img src="img/logo-marfil.webp" alt="" width="345" height="420"></i>
+      <i class="m-flor m-flor--blanca"></i>
+      <div class="m-carta"><i class="m-encaje"></i><p>Nos casamos</p><b>Elena<span>&amp;</span>Mateo</b><p>18 de octubre de 2027<br>cinco de la tarde</p><i class="m-encaje m-encaje--pie"></i></div>
+      <i class="m-flor m-flor--vino"></i>
+      <div class="m-tira"><i></i><i></i><i></i><i></i></div>
+      <i class="m-flor m-flor--rama"></i>
+      <div class="m-corazon"><span>18 · 10 · 27</span></div>
+      <i class="m-flor m-flor--vino2"></i>
+    </div>
+  </div>
+</section>
+
+<section class="eventos seccion" id="eventos">
+  <div class="suite" data-aparece role="img" aria-label="La invitación de boda de Kary y Marce y una de revelación de género, que salen de un sobre color vino sellado con el logotipo de Amore">
     <div class="sobre-solapa"><i></i></div>
     <div class="suite-cel suite-cel--xv"><div data-hero="derecha"></div></div>
     <div class="suite-cel suite-cel--boda"><div data-hero="izquierda"></div></div>
     <div class="sobre-frente"><i class="lado izq"></i><i class="lado der"></i><div class="bolsa"><i></i></div></div>
     <img class="suite-sello" src="img/sello-amore.webp" alt="" width="410" height="420">
   </div>
-</section>
-
-<section class="eventos seccion" id="eventos">
-  <div class="eventos-foto" data-aparece><img src="img/foto-boda.webp" alt="" width="1100" height="1369" loading="lazy"></div>
   <div class="eventos-texto">
     <h2 data-aparece>Cada celebración tiene su propia historia</h2>
     <p class="eventos-intro">Diseñamos invitaciones para todo tipo de eventos.</p>
@@ -200,9 +212,9 @@ if (matchMedia('(max-width:680px) and (prefers-reduced-motion:no-preference)').m
     </div>
   </div>
 </dialog>
-<script src="js/config.js?v=40"></script>
-<script src="js/proyectos.js?v=40"></script>
-<script src="js/invitaciones.js?v=40"></script>
-<script src="js/main.js?v=40"></script>
+<script src="js/config.js?v=44"></script>
+<script src="js/proyectos.js?v=44"></script>
+<script src="js/invitaciones.js?v=44"></script>
+<script src="js/main.js?v=44"></script>
 </body>
 </html>

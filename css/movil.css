@@ -33,13 +33,12 @@ h2{font-size:clamp(2rem,8.9vw,2.6rem);line-height:1.15}
 @keyframes levanta{70%{opacity:1}to{transform:rotateX(118deg);opacity:0}}
 .abre .ap-bolsa{animation:baja 1.35s .95s cubic-bezier(.65,0,.2,1) forwards}
 @keyframes baja{to{transform:translateY(105%)}}
-.con-apertura .nav,.con-apertura .hero h1,.con-apertura .suite,.con-apertura .hero-sub,.con-apertura .acciones{opacity:0}
+.con-apertura .nav,.con-apertura .hero h1,.con-apertura .mesa,.con-apertura .hero-sub,.con-apertura .acciones{opacity:0}
 .abre .hero h1,.abre .hero-sub,.abre .acciones,.abre .nav{animation:sube 1.2s 1.25s var(--curva) forwards}
 .abre .hero h1{animation-delay:1.35s}.abre .hero-sub,.abre .acciones,.abre .nav{animation-delay:2.1s}
 @keyframes sube{from{opacity:0;transform:translateY(1.8rem)}to{opacity:1;transform:none}}
-.abre .suite{animation:sube 1s 1.05s var(--curva) forwards}
-.abre .suite-cel{animation:sale 1.5s 1.45s cubic-bezier(.2,.8,.2,1) backwards}.abre .suite-cel--xv{animation-delay:1.62s}
-@keyframes sale{from{translate:0 33%;rotate:0deg}}
+.abre .mesa{animation:sube 1s 1.05s var(--curva) forwards}
+.abre .mesa-in>*{animation:posa 1.2s calc(1.25s + var(--o,0)*.13s) var(--curva) backwards}
 
 /* ── Navegación ── */
 .nav.fija{background:var(--marfil)}
@@ -51,16 +50,14 @@ h2{font-size:clamp(2rem,8.9vw,2.6rem);line-height:1.15}
 .hero{display:flex;flex-direction:column;gap:0;min-height:100svh;padding:5.5rem var(--margen) 3.5rem;text-align:center;justify-content:center}
 .hero-texto{display:contents}
 h1{order:1;font-size:clamp(2.15rem,9.8vw,2.9rem);line-height:1.12;margin:.4rem 0 1.5rem}
-.suite{order:2;width:min(100% + 1.5rem,25rem,(100svh - 19.5rem)*.847);align-self:center;margin:0 -.75rem}
+.mesa{order:2;flex:none;width:min(100% + .8rem,25rem,(100svh - 19.5rem)/1.12);align-self:center;margin:0 -.4rem}
 .hero-sub{order:3;margin:2.2rem auto 0;max-width:21rem;font-size:1rem}
 .acciones{order:4;justify-content:center;width:100%;margin-top:1.7rem}.acciones .boton{width:auto;min-width:15rem}.acciones .enlace{display:none}
 
-/* ── Eventos: foto a sangre que se funde con vino ── */
+/* ── Eventos: sobre claro con celulares, sobre vino ── */
 .eventos{display:block;position:relative;padding:0 0 6.5rem;background:#4b2028;color:var(--marfil);text-align:center}
-.eventos-foto{aspect-ratio:auto;height:min(118vw,78svh);max-height:none;margin:0;overflow:hidden}
-.eventos-foto img{height:112%;object-position:50% 40%}
-.eventos-foto::after{content:"";position:absolute;inset:0;background:linear-gradient(rgba(75,32,40,.1) 30%,rgba(75,32,40,.72) 74%,#4b2028 99%)}
-.eventos-texto{display:block;position:relative;margin-top:-6.5rem;padding:0 var(--margen)}
+.eventos{padding-top:4rem}.suite{--solapa:#c9b09e;--lado:#d3bcab;--frente:#e0ccbd;width:min(100% - 2.4rem,24rem);margin-inline:auto}
+.eventos-texto{display:block;margin-top:2.8rem;padding:0 var(--margen)}
 .eventos-intro{color:rgba(245,240,233,.84);max-width:18rem;margin:1.3rem auto 0}
 .eventos-lista{margin-top:3.2rem;border:0;display:grid;gap:1.5rem}
 .eventos-lista li{border:0;padding:0}.eventos-lista b{font-size:clamp(1.45rem,6.4vw,1.75rem);line-height:1.25;color:#ecd9cb}
@@ -137,8 +134,6 @@ h1{order:1;font-size:clamp(2.15rem,9.8vw,2.9rem);line-height:1.12;margin:.4rem 0
 }
 @media(max-width:680px) and (prefers-reduced-motion:no-preference){
 @supports(animation-timeline:view()){
-.eventos-foto img{animation:deriva linear both;animation-timeline:view()}
-@keyframes deriva{from{transform:translateY(-10%)}to{transform:none}}
 .proceso li+li::before{animation:hilo linear both;animation-timeline:view();animation-range:entry 0% cover 40%}
 @keyframes hilo{from{transform:scaleY(0)}}
 }}

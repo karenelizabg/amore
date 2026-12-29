@@ -32,9 +32,9 @@
   }), { rootMargin: '-45% 0px -50%' });
   enlaces.forEach((a) => { const s = $(a.getAttribute('href')); if (s) vigia.observe(s); });
 
-  /* Celulares de la portada: capturas de invitaciones abiertas. Para cambiarlas, reemplaza la imagen (640 × 1397 px). */
+  /* Celulares del sobre (sección de celebraciones): capturas de invitaciones abiertas. Para cambiarlas, reemplaza la imagen (640 × 1397 px). */
   const HERO = { izquierda: 'img/proyectos/portada-kary.webp?v=2', derecha: 'img/proyectos/portada-babyshower.webp?v=2' };
-  $$('[data-hero]').forEach((el) => { el.innerHTML = celular(`<img class="phone-captura" src="${HERO[el.dataset.hero]}" alt="">`); });
+  $$('[data-hero]').forEach((el) => { el.innerHTML = celular(`<img class="phone-captura" src="${HERO[el.dataset.hero]}" alt="" loading="lazy">`); });
 
   /* Galería */
   const rejilla = $('#rejilla'), estado = $('#galeria-estado');
