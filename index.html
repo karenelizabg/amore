@@ -17,9 +17,9 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=Manrope:wght@400;500&display=swap">
 <!-- Solo para el logotipo (Cinzel) y las invitaciones de muestra dentro de los celulares -->
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=DM+Sans:opsz,wght@9..40,500&family=Pinyon+Script&display=swap">
-<link rel="stylesheet" href="css/estilos.css?v=33">
-<link rel="stylesheet" href="css/invitaciones.css?v=33">
-<link rel="stylesheet" href="css/movil.css?v=33">
+<link rel="stylesheet" href="css/estilos.css?v=36">
+<link rel="stylesheet" href="css/invitaciones.css?v=36">
+<link rel="stylesheet" href="css/movil.css?v=36">
 <script>
 /* En celular la página empieza como un sobre cerrado (no aparece si se llega a una sección ni con movimiento reducido) */
 if (matchMedia('(max-width:680px) and (prefers-reduced-motion:no-preference)').matches && !location.hash) document.documentElement.classList.add('con-apertura');
@@ -108,9 +108,41 @@ if (matchMedia('(max-width:680px) and (prefers-reduced-motion:no-preference)').m
 </section>
 
 <section class="precios seccion" id="precios">
-  <div class="comparador" data-aparece>
+  <div class="precios-cab" data-aparece>
     <h2>Encuentra tu invitación ideal</h2>
-    <p class="comparador-sub">Elige el plan perfecto para celebrar tu historia.</p>
+    <p>Dos formas de celebrar una historia única.</p>
+  </div>
+  <div class="planes" data-aparece>
+    <article class="plan">
+      <header><h3>Básica</h3><p class="plan-precio">$600 <small>MXN</small></p><p class="plan-frase">Todo lo necesario para compartir tu gran día.</p></header>
+      <a class="boton elegir" href="#" data-wa="paquete" data-nombre="Invitación Web Básica ($600 MXN)">Elegir Básica</a>
+      <div class="plan-lista"><ul role="list">
+        <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m2.500 8.700 3.500 3.300 7.500-8"/></svg>Diseño personalizado</li>
+        <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m2.500 8.700 3.500 3.300 7.500-8"/></svg>Fecha, hora y ubicación</li>
+        <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m2.500 8.700 3.500 3.300 7.500-8"/></svg>Cuenta regresiva</li>
+        <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m2.500 8.700 3.500 3.300 7.500-8"/></svg>Google Maps</li>
+        <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m2.500 8.700 3.500 3.300 7.500-8"/></svg>Galería de fotografías</li>
+        <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m2.500 8.700 3.500 3.300 7.500-8"/></svg>Confirmación por WhatsApp</li>
+        <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m2.500 8.700 3.500 3.300 7.500-8"/></svg>Música de fondo</li>
+        <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m2.500 8.700 3.500 3.300 7.500-8"/></svg>Animaciones y transiciones</li>
+        <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m2.500 8.700 3.500 3.300 7.500-8"/></svg>PDF de recuerdo</li>
+      </ul></div>
+    </article>
+    <article class="plan plan--premium">
+      <header><span class="plan-sello">Recomendado</span><h3>Premium</h3><p class="plan-precio">$800 <small>MXN</small></p><p class="plan-frase">Una experiencia más completa para ti y tus invitados.</p></header>
+      <a class="boton elegir" href="#" data-wa="paquete" data-nombre="Invitación Web Premium ($800 MXN)">Elegir Premium</a>
+      <div class="plan-lista"><p class="plan-mas">Todo lo incluido en Básica, más:</p><ul role="list">
+        <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m2.500 8.700 3.500 3.300 7.500-8"/></svg>Diseño con mayor nivel de detalle</li>
+        <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m2.500 8.700 3.500 3.300 7.500-8"/></svg>Formulario de confirmación (RSVP)</li>
+        <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m2.500 8.700 3.500 3.300 7.500-8"/></svg>Pases de invitados</li>
+        <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m2.500 8.700 3.500 3.300 7.500-8"/></svg>Mesa de regalos</li>
+        <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m2.500 8.700 3.500 3.300 7.500-8"/></svg>Código de vestimenta</li>
+      </ul></div>
+    </article>
+  </div>
+  <details class="comparar">
+    <summary><span>Comparar todos los beneficios</span><span>Ocultar la comparación</span></summary>
+    <div class="comparador">
     <div class="tabla"><i class="c-panel"></i><i class="c-premium"></i>
     <table>
       <thead><tr><td></td><th scope="col"><span class="paquete">Básica</span><span class="precio">$600 <small>MXN</small></span></th><th scope="col"><span class="recomendado">Recomendado</span><span class="paquete">Premium</span><span class="precio">$800 <small>MXN</small></span></th></tr></thead>
@@ -129,10 +161,10 @@ if (matchMedia('(max-width:680px) and (prefers-reduced-motion:no-preference)').m
         <tr><th scope="row">Mesa de regalos</th><td><svg class="marca-no" viewBox="0 0 16 16" aria-hidden="true"><path d="M4.500 8h7"/></svg><span class="oculto">No incluido</span></td><td><svg class="marca-si" viewBox="0 0 16 16" aria-hidden="true"><path d="m3 8.500 3.300 3.300L13 4.700"/></svg><span class="oculto">Incluido</span></td></tr>
         <tr><th scope="row">Código de vestimenta</th><td><svg class="marca-no" viewBox="0 0 16 16" aria-hidden="true"><path d="M4.500 8h7"/></svg><span class="oculto">No incluido</span></td><td><svg class="marca-si" viewBox="0 0 16 16" aria-hidden="true"><path d="m3 8.500 3.300 3.300L13 4.700"/></svg><span class="oculto">Incluido</span></td></tr>
       </tbody>
-      <tfoot><tr><td></td><td><a class="boton elegir" href="#" data-wa="paquete" data-nombre="Invitación Web Básica ($600 MXN)">Elegir Básica</a></td><td><a class="boton elegir" href="#" data-wa="paquete" data-nombre="Invitación Web Premium ($800 MXN)">Elegir Premium</a></td></tr></tfoot>
     </table></div>
-  </div>
-  <div class="ajuste" data-aparece><p class="ajuste-titulo">Cada cotización se ajusta a tu proyecto</p><p>Algunas invitaciones llevan más detalles, funciones personalizadas o un diseño más exclusivo, y el precio se adapta a lo que necesitas. Si buscas algo más sencillo, pregunta por nuestras plantillas ya existentes: tienen un costo menor.</p><a class="enlace" href="#" data-wa="plantillas">Preguntar por plantillas</a></div>
+    </div>
+  </details>
+  <div class="ajuste" data-aparece><p class="ajuste-titulo">Cada cotización se ajusta a tu proyecto</p><p>Algunas invitaciones llevan más detalles, funciones personalizadas o un diseño más exclusivo, y el precio se adapta a lo que necesitas. Si buscas algo más sencillo, pregunta por nuestras plantillas ya existentes: tienen un costo menor.</p></div>
   <p class="entrega">Tiempo de entrega estimado: 4 a 5 días</p>
   <dl class="condiciones"><div><dt>Pago</dt><dd>Pagas al aprobar la vista previa final y entonces recibes tu enlace.</dd></div><div><dt>Vigencia</dt><dd>Tu invitación permanece activa hasta 3 meses después del evento.</dd></div><div><dt>Recuerdo</dt><dd>Te entregamos un PDF idéntico a tu invitación.</dd></div></dl>
 </section>
@@ -168,9 +200,9 @@ if (matchMedia('(max-width:680px) and (prefers-reduced-motion:no-preference)').m
     </div>
   </div>
 </dialog>
-<script src="js/config.js?v=33"></script>
-<script src="js/proyectos.js?v=33"></script>
-<script src="js/invitaciones.js?v=33"></script>
-<script src="js/main.js?v=33"></script>
+<script src="js/config.js?v=36"></script>
+<script src="js/proyectos.js?v=36"></script>
+<script src="js/invitaciones.js?v=36"></script>
+<script src="js/main.js?v=36"></script>
 </body>
 </html>
