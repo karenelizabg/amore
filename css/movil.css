@@ -124,3 +124,6 @@ h2,.eventos-texto h2,.precios-cab h2,.pie-titulo{font-size:var(--t2);line-height
 .eventos{position:relative;isolation:isolate}
 .eventos::before,.galeria::after{content:"";position:absolute;inset:0 calc(50% - 50vw);z-index:-1;pointer-events:none;background:url(../img/textura-flores.webp?v=60) center top/1500px auto;opacity:.3;-webkit-mask:linear-gradient(transparent,#000 8%,#000 92%,transparent);mask:linear-gradient(transparent,#000 8%,#000 92%,transparent)}
 @media(max-width:680px){.eventos::before{opacity:.07;background-size:900px auto}.galeria::after{background-size:900px auto}}
+
+/* Inspírate: color liso, sin textura */
+.galeria::after{display:none}
