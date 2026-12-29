@@ -1,5 +1,5 @@
 :root{--vino:#4B2028;--marfil:#F5F0E9;--beige:#E3D4C6;--champagne:#C49A83;--blanco:#FFFCF7;--tinta:#4B2028;--suave:#73545a;--linea:rgba(75,32,40,.2);
---titulo:'Libre Caslon Display','Big Caslon',Georgia,serif;--texto:'Manrope',system-ui,sans-serif;--logo:'Cinzel',Georgia,serif;
+--titulo:'DM Serif Display',Georgia,serif;--texto:'Manrope',system-ui,sans-serif;--logo:'Cinzel',Georgia,serif;
 --margen:clamp(1.25rem,5vw,5rem);--aire:clamp(5rem,10vw,9.5rem);--curva:cubic-bezier(.2,.7,.2,1)}
 *,*::before,*::after{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:4.5rem;-webkit-text-size-adjust:100%}
@@ -42,7 +42,7 @@ p,dd{text-wrap:pretty}
 /* Hero */
 .hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:clamp(2rem,5vw,6rem);max-width:1560px;min-height:min(100svh,980px);margin:auto;padding:6.5rem var(--margen) 4rem;position:relative}
 .hero::before{content:"";position:absolute;inset:0 calc(50% - 50vw);z-index:-1;background:url(../img/papel-flores-tapiz.webp) center/1120px;mix-blend-mode:multiply;opacity:.16;-webkit-mask:linear-gradient(#000 55%,transparent);mask:linear-gradient(#000 55%,transparent)}
-h1{font-size:clamp(2.75rem,4.5vw,4.5rem);line-height:1.1;letter-spacing:-.015em;margin:0 0 1.9rem}
+h1{font-size:clamp(2.3rem,4.4vw,4.2rem);line-height:1.1;letter-spacing:-.015em;margin:0 0 1.9rem}
 .hero-sub{max-width:27rem;font-size:1.02rem;line-height:1.8;color:var(--suave)}
 .acciones{display:flex;flex-wrap:wrap;gap:.8rem 2.2rem;margin-top:2.7rem}
 .suite{position:relative;width:min(100%,36rem,calc((100svh - 11.5rem)*.847));aspect-ratio:1/1.18;margin-inline:auto;isolation:isolate}
@@ -227,7 +227,7 @@ h1{font-size:clamp(2.75rem,4.5vw,4.5rem);line-height:1.1;letter-spacing:-.015em;
 .beneficios{grid-template-columns:1fr}.beneficios-cab img{display:none}
 }
 @media(max-width:860px){
-.hero{grid-template-columns:1fr;padding-top:6.5rem;min-height:0;gap:2.5rem}.suite,.mesa{width:min(100%,32rem)}
+.hero{grid-template-columns:1fr;padding-top:6.5rem;min-height:0;gap:2.5rem}h1{font-size:3.6rem}.suite,.mesa{width:min(100%,32rem)}
 .eventos{grid-template-columns:1fr}
 .proceso ol{grid-template-columns:1fr 1fr;gap:3rem 0}.proceso li:nth-child(2)>span::after{display:none}
 .preguntas{grid-template-columns:1fr}
