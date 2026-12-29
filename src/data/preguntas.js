@@ -4,6 +4,10 @@ export const PREGUNTAS = [
     "respuesta": "Sí. Los colores, las tipografías y los detalles se eligen contigo para que la invitación combine con tu evento."
   },
   {
+    "pregunta": "¿Cuántas fotos puedo incluir?",
+    "respuesta": "La verdad, nos adaptamos a ti. Tu invitación puede llevar fotos o no llevar ninguna; el máximo son 20, aunque recomendamos no pasar de 15."
+  },
+  {
     "pregunta": "¿El precio puede cambiar?",
     "respuesta": "Sí. $600 MXN es el precio base y la cotización se ajusta a cada proyecto, según los detalles, la personalización y qué tan exclusivo sea el diseño. También puedes preguntar por plantillas ya existentes, que tienen un costo menor."
   },
@@ -24,19 +28,7 @@ export const PREGUNTAS = [
     "respuesta": "Tu invitación sigue en línea hasta 3 meses después de tu evento."
   },
   {
-    "pregunta": "¿Puedo compartirla por WhatsApp?",
-    "respuesta": "Sí. Recibes un enlace que puedes enviar por WhatsApp a todos tus invitados y que se abre en cualquier celular."
-  },
-  {
     "pregunta": "¿Incluye confirmación de asistencia?",
     "respuesta": "Sí. Tus invitados pueden confirmar por WhatsApp, o las respuestas pueden registrarse en un Excel para que lleves el control de tu lista. Próximamente tendremos también una plataforma de gestión de invitados."
-  },
-  {
-    "pregunta": "¿Puedo agregar música?",
-    "respuesta": "Sí. Los dos paquetes incluyen música de fondo. En la Premium la personalizamos con la canción que tú elijas."
-  },
-  {
-    "pregunta": "¿Incluye una versión PDF?",
-    "respuesta": "Sí. Ambos paquetes incluyen un PDF idéntico a tu invitación, para que lo guardes de recuerdo."
   }
 ];
