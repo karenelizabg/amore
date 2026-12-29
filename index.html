@@ -13,13 +13,13 @@
 <link rel="icon" type="image/png" href="img/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<!-- Tipografía de la marca: DM Serif Display (títulos) y Manrope (todo lo demás) -->
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Manrope:wght@400;500&display=swap">
+<!-- Tipografía de la marca: DM Serif Display (títulos; Source Serif 4 solo en el de eventos) y Manrope (todo lo demás) -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Source+Serif+4:ital,opsz,wght@0,8..60,600;1,8..60,400;1,8..60,600&family=Manrope:wght@400;500&display=swap">
 <!-- Solo para el logotipo (Cinzel) y las invitaciones de muestra dentro de los celulares -->
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=DM+Sans:opsz,wght@9..40,500&family=Pinyon+Script&display=swap">
-<link rel="stylesheet" href="css/estilos.css?v=67">
-<link rel="stylesheet" href="css/invitaciones.css?v=67">
-<link rel="stylesheet" href="css/movil.css?v=67">
+<link rel="stylesheet" href="css/estilos.css?v=83">
+<link rel="stylesheet" href="css/invitaciones.css?v=83">
+<link rel="stylesheet" href="css/movil.css?v=83">
 </head>
 <body>
 <a class="saltar" href="#contenido">Ir al contenido</a>
@@ -46,17 +46,19 @@
 </section>
 
 <section class="eventos seccion" id="eventos">
-  <div class="suite" data-aparece role="img" aria-label="La invitación de boda de Kary y Marce y una de revelación de género, que salen de un sobre color vino sellado con el logotipo de Amore">
+  <div class="suite" data-aparece role="img" aria-label="Una invitación de boda y una de revelación de género, que salen de un sobre color vino sellado con el logotipo de Amore">
     <div class="sobre-solapa"><i></i></div>
+    <img class="suite-flor suite-flor--izq" src="img/nube-flor.webp" alt="" width="560" height="1024" loading="lazy">
+    <img class="suite-flor suite-flor--der" src="img/nube-flor.webp" alt="" width="560" height="1024" loading="lazy">
     <div class="suite-cel suite-cel--xv"><div data-hero="derecha"></div></div>
     <div class="suite-cel suite-cel--boda"><div data-hero="izquierda"></div></div>
     <div class="sobre-frente"><i class="lado izq"></i><i class="lado der"></i><div class="bolsa"><i></i></div></div>
     <img class="suite-sello" src="img/sello-amore.webp" alt="" width="410" height="420">
   </div>
   <div class="eventos-texto">
-    <h2 data-aparece>La primera impresión de tu evento</h2>
+    <h2 data-aparece>La <em>primera impresión</em><br> de tu evento</h2>
     <p class="eventos-intro">Todo empieza con una invitación. Esa que emociona a tus invitados y los hace empezar a contar los días para celebrar contigo.</p>
-    <ul class="eventos-lista"><li><b>Bodas</b></li><li><b>XV años</b></li><li><b>Bautizo</b></li><li><b>Baby shower</b></li><li><b>Revelación de género</b></li><li><b>Cumpleaños</b></li><li><b>Y mucho más</b></li></ul>
+    <ul class="eventos-lista"><li><b>Bodas</b></li><li><b>XV años</b></li><li><b>Bautizo</b></li><li><b>Baby shower</b></li><li><b>Revelación de género</b></li><li><b>Cumpleaños</b></li><li class="eventos-mas">Y muchas otras celebraciones.</li></ul>
   </div>
 </section>
 
@@ -172,9 +174,9 @@
     </div>
   </div>
 </dialog>
-<script src="js/config.js?v=67"></script>
-<script src="js/proyectos.js?v=67"></script>
-<script src="js/invitaciones.js?v=67"></script>
-<script src="js/main.js?v=67"></script>
+<script src="js/config.js?v=83"></script>
+<script src="js/proyectos.js?v=83"></script>
+<script src="js/invitaciones.js?v=83"></script>
+<script src="js/main.js?v=83"></script>
 </body>
 </html>

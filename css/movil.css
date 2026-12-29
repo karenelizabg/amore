@@ -26,10 +26,11 @@ h1{order:1;font-size:clamp(1.8rem,9.4vw,3.3rem);line-height:1.1;margin:.4rem 0 1
 /* ── Eventos: sobre claro con celulares, sobre vino ── */
 .eventos{display:block;position:relative;padding:0 0 6.5rem;background:#4b2028;color:var(--marfil);text-align:center}
 .eventos{padding-top:4rem}.suite{--solapa:#c9b09e;--lado:#d3bcab;--frente:#e0ccbd;width:min(100% - 2.4rem,24rem);margin-inline:auto}
+.suite::before{background:rgba(245,240,233,.09)}
 .eventos-texto{display:block;margin-top:2.8rem;padding:0 var(--margen)}
 .eventos-intro{color:rgba(245,240,233,.84);max-width:18rem;margin:1.3rem auto 0}
 .eventos-lista{margin:2.4rem auto 0;gap:.6rem;max-width:24rem}
-.eventos-lista li{padding:.5rem .7rem;background:#6e3742}.eventos-lista b{font-size:.86rem}
+.eventos-lista li{padding:.5rem .3rem;border-color:rgba(196,154,131,.7)}.eventos-lista b{font-size:.82rem;color:var(--marfil)}.eventos-lista .eventos-mas{padding:0;color:rgba(245,240,233,.72);font-size:1.05rem}
 
 /* ── Galería: una invitación a la vez ── */
 .galeria{padding-inline:0;overflow:clip}.galeria::before{transition:background-color .9s}
