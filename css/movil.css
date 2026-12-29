@@ -127,3 +127,8 @@ h2,.eventos-texto h2,.precios-cab h2,.pie-titulo{font-size:var(--t2);line-height
 
 /* Inspírate: color liso, sin textura */
 .galeria::after{display:none}
+
+/* Inspírate: beige más claro (y en celular, los tonos de cada diseño también) */
+.galeria::before{background-color:#ebe4da}
+.galeria.con-tono::before{background-color:color-mix(in srgb,var(--tono) 55%,#f4f1ea)}
+@media(min-width:681px){.galeria.con-tono::before{background-color:#ebe4da}}
