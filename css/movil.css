@@ -2,42 +2,11 @@
    AMORE · Experiencia en celular (hasta 680 px)
    Se carga al final y solo afecta a pantallas chicas.
    ───────────────────────────────────────────── */
-.apertura,.puntos{display:none}
+.puntos{display:none}
 
 @media(max-width:680px){
 :root{--aire:6.5rem;--margen:1.5rem}
 h2{font-size:clamp(2rem,8.9vw,2.6rem);line-height:1.15}
-
-/* ── Apertura: el sobre ocupa la pantalla y se abre al tocarlo ── */
-.con-apertura{overflow:hidden}.con-apertura body{overflow:hidden}
-.con-apertura .apertura{display:block;position:fixed;inset:0;z-index:60;width:100%;height:100lvh;overflow:hidden;color:var(--marfil);perspective:1100px;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
-.apertura span,.apertura img{position:absolute;display:block}
-.ap-bolsa{inset:0;filter:drop-shadow(0 -3px 9px rgba(20,5,8,.5))}
-.ap-bolsa::before,.ap-bolsa::after{content:"";position:absolute;inset:0;background:#54252e url(../img/papel.webp) center/420px;background-blend-mode:multiply}
-.ap-bolsa::before{clip-path:polygon(0 0,50% 50svh,100% 0,100% 100%,0 100%)}
-.ap-bolsa::after{background-color:#5f2c37;clip-path:polygon(0 100%,0 92svh,47% 47svh,50% 45.5svh,53% 47svh,100% 92svh,100% 100%)}
-.ap-solapa{inset:0 0 auto;height:56svh;transform-origin:50% 0;filter:drop-shadow(0 5px 12px rgba(20,5,8,.6))}
-.ap-solapa::before,.ap-solapa::after{content:"";position:absolute;inset:0;clip-path:polygon(0 0,100% 0,100% 2%,54% 96.5%,51.5% 99.5%,50% 100%,48.5% 99.5%,46% 96.5%,0 2%)}
-.ap-solapa::before{background:#b98d76}
-.ap-solapa::after{bottom:1.5px;background:linear-gradient(rgba(30,8,12,.28),transparent 55%),#642f3a url(../img/papel.webp) center/420px;background-blend-mode:normal,multiply}
-.ap-marca{z-index:1;left:0;right:0;top:15svh;text-align:center;font:500 1.55rem/1 var(--logo);letter-spacing:.34em;text-indent:.34em;text-transform:uppercase}
-.apertura .ap-marca img{position:static;width:2.9rem;margin:0 auto 1.1rem}
-.apertura .ap-sello{width:8.2rem;max-width:none;left:50%;top:56svh;margin:-4.5rem 0 0 -4.1rem;filter:drop-shadow(0 9px 12px rgba(20,5,8,.55));animation:late 2.6s ease-in-out infinite}
-@keyframes late{50%{scale:1.055}}
-.ap-texto{left:0;right:0;top:calc(56svh + 6.2rem);padding:0 var(--margen);text-align:center;text-wrap:balance;font:400 clamp(1.75rem,7.8vw,2.15rem)/1.2 var(--titulo)}
-.ap-texto small{display:block;margin-top:1.2rem;font:400 .86rem/1.4 var(--texto);letter-spacing:.02em;opacity:.82}
-.abre .ap-sello{animation:rompe .75s var(--curva) forwards}
-@keyframes rompe{25%{scale:.9}to{scale:1.500;opacity:0}}
-.abre .ap-texto,.abre .ap-marca{opacity:0;transition:opacity .35s}
-.abre .ap-solapa{animation:levanta 1.05s .32s cubic-bezier(.5,0,.3,1) forwards}
-@keyframes levanta{70%{opacity:1}to{transform:rotateX(118deg);opacity:0}}
-.abre .ap-bolsa{animation:baja 1.35s .95s cubic-bezier(.65,0,.2,1) forwards}
-@keyframes baja{to{transform:translateY(105%)}}
-.con-apertura .nav,.con-apertura .hero h1,.con-apertura .mesa,.con-apertura .hero-sub,.con-apertura .acciones{opacity:0}
-.abre .hero h1,.abre .hero-sub,.abre .acciones,.abre .nav{animation:sube 1.2s 1.25s var(--curva) forwards}
-.abre .hero h1{animation-delay:1.35s}.abre .hero-sub,.abre .acciones,.abre .nav{animation-delay:2.1s}
-@keyframes sube{from{opacity:0;transform:translateY(1.8rem)}to{opacity:1;transform:none}}
-.abre .mesa{animation:sube 1s 1.05s var(--curva) forwards}
 
 /* ── Navegación ── */
 .nav.fija{background:var(--marfil)}
@@ -48,9 +17,10 @@ h2{font-size:clamp(2rem,8.9vw,2.6rem);line-height:1.15}
 /* ── Portada ── */
 .hero{display:flex;flex-direction:column;gap:0;min-height:100svh;padding:5.5rem var(--margen) 3.5rem;text-align:center;justify-content:center}
 .hero-texto{display:contents}
+.hero::before{--rumbo:linear-gradient(rgba(0,0,0,.3) 24%,rgba(0,0,0,.9) 36%,rgba(0,0,0,.9) 62%,rgba(0,0,0,.3) 76%)}
 h1{order:1;font-size:clamp(1.8rem,9.4vw,3.3rem);line-height:1.1;margin:.4rem 0 1.5rem}
 .mesa{order:2;flex:none;width:min(100% + .8rem,25rem,(100svh - 21.8rem)*0.909);align-self:center;margin:0 -.4rem}
-.hero-sub{order:3;margin:2.2rem auto 0;max-width:21rem;font-size:1rem}
+.hero-sub{order:3;margin:2rem auto 0;max-width:none;font-size:clamp(1rem,4.7vw,1.3rem);text-wrap:balance}
 .acciones{order:4;justify-content:center;width:100%;margin-top:1.7rem}.acciones .boton{width:auto;min-width:15rem}.acciones .enlace{display:none}
 
 /* ── Eventos: sobre claro con celulares, sobre vino ── */

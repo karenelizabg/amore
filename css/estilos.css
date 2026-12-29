@@ -41,9 +41,11 @@ p,dd{text-wrap:pretty}
 
 /* Hero */
 .hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:clamp(2rem,5vw,6rem);max-width:1560px;min-height:min(100svh,980px);margin:auto;padding:6.5rem var(--margen) 4rem;position:relative}
-.hero::before{content:"";position:absolute;inset:0 calc(50% - 50vw);z-index:-1;background:url(../img/papel-flores-tapiz.webp) center/1120px;mix-blend-mode:multiply;opacity:.16;-webkit-mask:linear-gradient(#000 55%,transparent);mask:linear-gradient(#000 55%,transparent)}
+.hero::before{content:"";position:absolute;inset:0 calc(50% - 50vw);z-index:-1;background:url(../img/textura-flores.webp?v=60) center/cover;--rumbo:linear-gradient(90deg,rgba(0,0,0,.3) 36%,rgba(0,0,0,.9) 66%);-webkit-mask:var(--rumbo),linear-gradient(#000 68%,transparent);-webkit-mask-composite:source-in;mask:var(--rumbo),linear-gradient(#000 68%,transparent);mask-composite:intersect}
+/* La textura es tenue detrás del texto y se define hacia la imagen (a un lado en computadora, abajo en tableta) */
+@media(max-width:860px){.hero::before{--rumbo:linear-gradient(rgba(0,0,0,.3) 24%,rgba(0,0,0,.9) 48%)}}
 h1{font-size:clamp(2.3rem,4.4vw,4.2rem);line-height:1.1;letter-spacing:-.015em;margin:0 0 1.9rem}
-.hero-sub{max-width:27rem;font-size:1.02rem;line-height:1.8;color:var(--suave)}
+.hero-sub{max-width:32rem;font-size:clamp(1.15rem,1.6vw,1.4rem);line-height:1.6;color:var(--suave)}
 .acciones{display:flex;flex-wrap:wrap;gap:.8rem 2.2rem;margin-top:2.7rem}
 .suite{position:relative;width:min(100%,36rem,calc((100svh - 11.5rem)*.847));aspect-ratio:1/1.18;margin-inline:auto;isolation:isolate}
 .suite-cel{position:absolute;width:39%}
@@ -65,12 +67,10 @@ h1{font-size:clamp(2.3rem,4.4vw,4.2rem);line-height:1.1;letter-spacing:-.015em;m
 .bolsa{background:none!important;filter:drop-shadow(0 -2px 4px rgba(30,8,12,.4))}
 .bolsa i{background:var(--frente) var(--papel);background-blend-mode:multiply;clip-path:polygon(0 100%,45% 37.8%,48% 35.2%,50% 34.7%,52% 35.2%,55% 37.8%,100% 100%)}
 .suite-sello{position:absolute;width:15.5%;left:42.25%;top:65.4%;filter:drop-shadow(0 3px 4px rgba(20,5,8,.35))}
-/* Entrada: el texto aparece por partes y la papelería se va colocando sobre la mesa (en celular la hace la apertura, en movil.css) */
-@media(min-width:681px){
+/* Entrada: el texto aparece por partes y la papelería se va colocando sobre la mesa */
 .nav{animation:aparece 1.2s .1s var(--curva) backwards}
 .hero h1,.hero-sub,.acciones{animation:asoma 1.3s .2s var(--curva) backwards}.hero-sub{animation-delay:.38s}.acciones{animation-delay:.52s}
 .mesa{animation:posa 1.5s .25s var(--curva) backwards}
-}
 @keyframes posa{from{opacity:0;translate:0 1.4rem;scale:.985}}
 .suite.visto .suite-cel{animation:sale-sobre 1.8s .3s var(--curva) backwards}.suite.visto .suite-cel--xv{animation-delay:.47s}
 @keyframes aparece{from{opacity:0}}
