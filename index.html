@@ -17,9 +17,9 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=Manrope:wght@400;500&display=swap">
 <!-- Solo para el logotipo (Cinzel) y las invitaciones de muestra dentro de los celulares -->
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=DM+Sans:opsz,wght@9..40,500&family=Pinyon+Script&display=swap">
-<link rel="stylesheet" href="css/estilos.css?v=30">
-<link rel="stylesheet" href="css/invitaciones.css?v=30">
-<link rel="stylesheet" href="css/movil.css?v=30">
+<link rel="stylesheet" href="css/estilos.css?v=32">
+<link rel="stylesheet" href="css/invitaciones.css?v=32">
+<link rel="stylesheet" href="css/movil.css?v=32">
 <script>
 /* En celular la página empieza como un sobre cerrado (no aparece si se llega a una sección ni con movimiento reducido) */
 if (matchMedia('(max-width:680px) and (prefers-reduced-motion:no-preference)').matches && !location.hash) document.documentElement.classList.add('con-apertura');
@@ -110,11 +110,12 @@ if (matchMedia('(max-width:680px) and (prefers-reduced-motion:no-preference)').m
 <section class="precios seccion" id="precios">
   <div class="comparador" data-aparece>
     <h2>Encuentra tu invitación ideal</h2>
-    <div class="tabla"><i class="c-panel"></i><i class="c-col"></i><i class="c-col c-col--vino"></i>
+    <p class="comparador-sub">Elige el plan perfecto para celebrar tu historia.</p>
+    <div class="tabla"><i class="c-panel"></i><i class="c-premium"></i>
     <table>
-      <thead><tr><td></td><th scope="col"><span class="precio">$600 <small>MXN</small></span><span class="paquete">Básica</span></th><th scope="col"><span class="precio">$800 <small>MXN</small></span><span class="paquete">Premium</span></th></tr></thead>
+      <thead><tr><td></td><th scope="col"><span class="paquete">Básica</span><span class="precio">$600 <small>MXN</small></span></th><th scope="col"><span class="recomendado">Recomendado</span><span class="paquete">Premium</span><span class="precio">$800 <small>MXN</small></span></th></tr></thead>
       <tbody>
-        <tr class="en-palabras"><th scope="row">Diseño</th><td>Personalizado</td><td>Premium, a mayor detalle</td></tr>
+        <tr><th scope="row">Diseño</th><td>Personalizado</td><td>Mayor nivel de detalle</td></tr>
         <tr><th scope="row">Fecha, hora y ubicación del evento</th><td><svg class="marca-si" viewBox="0 0 16 16" aria-hidden="true"><path d="m3 8.500 3.300 3.300L13 4.700"/></svg><span class="oculto">Incluido</span></td><td><svg class="marca-si" viewBox="0 0 16 16" aria-hidden="true"><path d="m3 8.500 3.300 3.300L13 4.700"/></svg><span class="oculto">Incluido</span></td></tr>
         <tr><th scope="row">Cuenta regresiva</th><td><svg class="marca-si" viewBox="0 0 16 16" aria-hidden="true"><path d="m3 8.500 3.300 3.300L13 4.700"/></svg><span class="oculto">Incluido</span></td><td><svg class="marca-si" viewBox="0 0 16 16" aria-hidden="true"><path d="m3 8.500 3.300 3.300L13 4.700"/></svg><span class="oculto">Incluido</span></td></tr>
         <tr><th scope="row">Botón de acceso a Google Maps</th><td><svg class="marca-si" viewBox="0 0 16 16" aria-hidden="true"><path d="m3 8.500 3.300 3.300L13 4.700"/></svg><span class="oculto">Incluido</span></td><td><svg class="marca-si" viewBox="0 0 16 16" aria-hidden="true"><path d="m3 8.500 3.300 3.300L13 4.700"/></svg><span class="oculto">Incluido</span></td></tr>
@@ -123,11 +124,12 @@ if (matchMedia('(max-width:680px) and (prefers-reduced-motion:no-preference)').m
         <tr><th scope="row">Música de fondo</th><td><svg class="marca-si" viewBox="0 0 16 16" aria-hidden="true"><path d="m3 8.500 3.300 3.300L13 4.700"/></svg><span class="oculto">Incluido</span></td><td><svg class="marca-si" viewBox="0 0 16 16" aria-hidden="true"><path d="m3 8.500 3.300 3.300L13 4.700"/></svg><span class="oculto">Incluido</span></td></tr>
         <tr><th scope="row">Animaciones y transiciones</th><td><svg class="marca-si" viewBox="0 0 16 16" aria-hidden="true"><path d="m3 8.500 3.300 3.300L13 4.700"/></svg><span class="oculto">Incluido</span></td><td><svg class="marca-si" viewBox="0 0 16 16" aria-hidden="true"><path d="m3 8.500 3.300 3.300L13 4.700"/></svg><span class="oculto">Incluido</span></td></tr>
         <tr><th scope="row">PDF de recuerdo</th><td><svg class="marca-si" viewBox="0 0 16 16" aria-hidden="true"><path d="m3 8.500 3.300 3.300L13 4.700"/></svg><span class="oculto">Incluido</span></td><td><svg class="marca-si" viewBox="0 0 16 16" aria-hidden="true"><path d="m3 8.500 3.300 3.300L13 4.700"/></svg><span class="oculto">Incluido</span></td></tr>
-        <tr><th scope="row">Formulario personalizado para confirmar asistencia (RSVP)</th><td><svg class="marca-no" viewBox="0 0 16 16" aria-hidden="true"><path d="m4.500 4.500 7 7M11.500 4.500l-7 7"/></svg><span class="oculto">No incluido</span></td><td><svg class="marca-si" viewBox="0 0 16 16" aria-hidden="true"><path d="m3 8.500 3.300 3.300L13 4.700"/></svg><span class="oculto">Incluido</span></td></tr>
-        <tr><th scope="row">Pases de invitados</th><td><svg class="marca-no" viewBox="0 0 16 16" aria-hidden="true"><path d="m4.500 4.500 7 7M11.500 4.500l-7 7"/></svg><span class="oculto">No incluido</span></td><td><svg class="marca-si" viewBox="0 0 16 16" aria-hidden="true"><path d="m3 8.500 3.300 3.300L13 4.700"/></svg><span class="oculto">Incluido</span></td></tr>
-        <tr><th scope="row">Mesa de regalos</th><td><svg class="marca-no" viewBox="0 0 16 16" aria-hidden="true"><path d="m4.500 4.500 7 7M11.500 4.500l-7 7"/></svg><span class="oculto">No incluido</span></td><td><svg class="marca-si" viewBox="0 0 16 16" aria-hidden="true"><path d="m3 8.500 3.300 3.300L13 4.700"/></svg><span class="oculto">Incluido</span></td></tr>
-        <tr><th scope="row">Código de vestimenta</th><td><svg class="marca-no" viewBox="0 0 16 16" aria-hidden="true"><path d="m4.500 4.500 7 7M11.500 4.500l-7 7"/></svg><span class="oculto">No incluido</span></td><td><svg class="marca-si" viewBox="0 0 16 16" aria-hidden="true"><path d="m3 8.500 3.300 3.300L13 4.700"/></svg><span class="oculto">Incluido</span></td></tr>
+        <tr><th scope="row">Formulario personalizado para confirmar asistencia (RSVP)</th><td><svg class="marca-no" viewBox="0 0 16 16" aria-hidden="true"><path d="M4.500 8h7"/></svg><span class="oculto">No incluido</span></td><td><svg class="marca-si" viewBox="0 0 16 16" aria-hidden="true"><path d="m3 8.500 3.300 3.300L13 4.700"/></svg><span class="oculto">Incluido</span></td></tr>
+        <tr><th scope="row">Pases de invitados</th><td><svg class="marca-no" viewBox="0 0 16 16" aria-hidden="true"><path d="M4.500 8h7"/></svg><span class="oculto">No incluido</span></td><td><svg class="marca-si" viewBox="0 0 16 16" aria-hidden="true"><path d="m3 8.500 3.300 3.300L13 4.700"/></svg><span class="oculto">Incluido</span></td></tr>
+        <tr><th scope="row">Mesa de regalos</th><td><svg class="marca-no" viewBox="0 0 16 16" aria-hidden="true"><path d="M4.500 8h7"/></svg><span class="oculto">No incluido</span></td><td><svg class="marca-si" viewBox="0 0 16 16" aria-hidden="true"><path d="m3 8.500 3.300 3.300L13 4.700"/></svg><span class="oculto">Incluido</span></td></tr>
+        <tr><th scope="row">Código de vestimenta</th><td><svg class="marca-no" viewBox="0 0 16 16" aria-hidden="true"><path d="M4.500 8h7"/></svg><span class="oculto">No incluido</span></td><td><svg class="marca-si" viewBox="0 0 16 16" aria-hidden="true"><path d="m3 8.500 3.300 3.300L13 4.700"/></svg><span class="oculto">Incluido</span></td></tr>
       </tbody>
+      <tfoot><tr><td></td><td><a class="boton elegir" href="#" data-wa="paquete" data-nombre="Invitación Web Básica ($600 MXN)">Elegir Básica</a></td><td><a class="boton elegir" href="#" data-wa="paquete" data-nombre="Invitación Web Premium ($800 MXN)">Elegir Premium</a></td></tr></tfoot>
     </table></div>
   </div>
   <div class="ajuste" data-aparece><p class="ajuste-titulo">Cada cotización se ajusta a tu proyecto</p><p>Algunas invitaciones llevan más detalles, funciones personalizadas o un diseño más exclusivo, y el precio se adapta a lo que necesitas. Si buscas algo más sencillo, pregunta por nuestras plantillas ya existentes: tienen un costo menor.</p><a class="enlace" href="#" data-wa="plantillas">Preguntar por plantillas</a></div>
@@ -166,9 +168,9 @@ if (matchMedia('(max-width:680px) and (prefers-reduced-motion:no-preference)').m
     </div>
   </div>
 </dialog>
-<script src="js/config.js?v=30"></script>
-<script src="js/proyectos.js?v=30"></script>
-<script src="js/invitaciones.js?v=30"></script>
-<script src="js/main.js?v=30"></script>
+<script src="js/config.js?v=32"></script>
+<script src="js/proyectos.js?v=32"></script>
+<script src="js/invitaciones.js?v=32"></script>
+<script src="js/main.js?v=32"></script>
 </body>
 </html>
