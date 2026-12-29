@@ -13,7 +13,7 @@ export const CATEGORIAS = {
   bodas: { nombre: 'Boda', filtro: 'Bodas' },
   xv: { nombre: 'XV años' },
   bautizos: { nombre: 'Bautizo', filtro: 'Bautizos' },
-  baby: { nombre: 'Baby shower' },
+  baby: { nombre: 'Revelación de género' },
   comunion: { nombre: 'Primera comunión' },
   cumple: { nombre: 'Cumpleaños' },
 };
@@ -28,7 +28,7 @@ export const PROYECTOS = [
     descripcion: 'Verde olivo, encaje y un sello de lacre botánico que abre la invitación.',
   },
   {
-    nombre: 'Dalia',
+    nombre: 'Boda mexicana',
     categoria: 'bodas',
     url: 'demos/dalia/index.html',
     imagen: 'img/proyectos/dalia.webp',
@@ -36,7 +36,7 @@ export const PROYECTOS = [
     descripcion: 'Magenta, naranja y flores vivas para una boda llena de color.',
   },
   {
-    nombre: 'Kary y Marce',
+    nombre: 'Boda azul',
     categoria: 'bodas',
     url: 'demos/kary/index.html',
     imagen: 'img/proyectos/kary.webp',
@@ -44,7 +44,7 @@ export const PROYECTOS = [
     descripcion: 'Monograma en relieve, sobre de encaje y tonos café para una boda clásica.',
   },
   {
-    nombre: 'Baby shower',
+    nombre: 'Revelación de género',
     categoria: 'baby',
     url: 'demos/babyshower/index.html',
     imagen: 'img/proyectos/babyshower.webp',
