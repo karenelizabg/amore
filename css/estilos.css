@@ -86,8 +86,9 @@ h1{font-size:clamp(2.3rem,4.4vw,4.2rem);line-height:1.1;letter-spacing:-.015em;m
 .eventos-intro{margin-top:1.4rem;color:var(--suave);font-size:1.05rem}
 /* Tipos de evento como etiquetas, en dos columnas */
 .eventos-lista{display:grid;grid-template-columns:1fr 1fr;gap:.7rem;margin-top:2rem;max-width:33rem}
-.eventos-lista li{display:flex;align-items:center;justify-content:center;min-height:3.25rem;padding:.55rem 1rem;border:1px solid var(--linea);border-radius:2rem;text-align:center;text-wrap:balance}
-.eventos-lista b{font:400 .92rem/1.35 var(--texto);color:var(--suave)}
+.eventos-lista li{display:flex;align-items:center;justify-content:center;min-height:3.25rem;padding:.55rem 1rem;background:var(--vino);border-radius:2rem;text-align:center;text-wrap:balance}
+.eventos-lista li:last-child:nth-child(odd){grid-column:1/-1;justify-self:center;width:calc(50% - .35rem)}
+.eventos-lista b{font:400 .92rem/1.35 var(--texto);color:#fff}
 /* En computadora la sección se ve completa en una pantalla */
 @media(min-width:861px){.eventos{padding-block:clamp(3.5rem,8svh,6rem)}}
 
