@@ -6,7 +6,16 @@
 .filtros button:hover{border-color:var(--champagne)}.filtros [aria-pressed=true]{border-color:var(--vino)}
 /* De tres en tres; la última fila queda centrada. El ancho se limita para que cada celular quepa en la pantalla */
 @media(min-width:681px){
-.rejilla{--hueco:clamp(1.6rem,6vw,6.5rem);--pieza:min(18.5rem,calc((min(100vw,1560px) - 2*var(--margen) - 2*var(--hueco) - 1rem)/3),max(12rem,calc((100svh - 17rem)*.476)));display:flex;flex-wrap:wrap;justify-content:center;gap:clamp(3rem,5vw,4.5rem) var(--hueco);max-width:calc(3*var(--pieza) + 2*var(--hueco) + 2px);margin:clamp(2.5rem,4vw,3.8rem) auto 0}
+.rejilla {
+  --hueco: clamp(1.6rem,6vw,6.5rem);
+  --pieza: min(18.5rem,calc((min(100vw,1560px) - 2*var(--margen) - 2*var(--hueco) - 1rem)/3),max(12rem,calc((100svh - 17rem)*.476)));
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: clamp(3rem,5vw,4.5rem) var(--hueco);
+  max-width: calc(3*var(--pieza) + 2*var(--hueco) + 2px);
+  margin: clamp(2.5rem,4vw,3.8rem) auto 0;
+}
 .rejilla li{flex:0 0 var(--pieza)}
 }
 .pieza{display:block;width:100%;text-align:left}
