@@ -1,0 +1,16 @@
+/* El orden importa: movil.css va al final para que mande en pantallas chicas. */
+@import './base.css';
+@import './encabezado.css';
+@import './portada.css';
+@import './eventos.css';
+@import './galeria.css';
+@import './beneficios.css';
+@import './precios.css';
+@import './proceso.css';
+@import './preguntas.css';
+@import './pie.css';
+@import './visor.css';
+@import './adaptable.css';
+@import './controles.css';
+@import './celular.css';
+@import './movil.css';

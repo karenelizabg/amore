@@ -1,0 +1,22 @@
+/* Beneficios */
+.beneficios{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(2rem,6vw,7rem)}
+.beneficios-cab{display:flex;flex-direction:column}.beneficios-cab p{color:var(--suave);max-width:24rem;margin-top:1.4rem}
+.beneficios-cab img{width:min(66%,15rem);margin:auto auto 0;padding-top:2rem}
+.beneficios-lista{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--linea)}
+.beneficios-lista li{padding:2.4rem 1.6rem 2.8rem;border-bottom:1px solid var(--linea);border-left:1px solid var(--linea)}
+.beneficios-lista li:nth-child(3n+1){border-left:0;padding-left:0}
+.beneficios-lista svg{width:3rem;fill:none;stroke:var(--vino);stroke-width:1;stroke-linejoin:round;stroke-linecap:round;overflow:visible}
+.beneficios-lista h3{font:400 1.4rem/1.25 var(--titulo);margin:1.6rem 0 .6rem;text-wrap:balance}.beneficios-lista p{color:var(--suave);font-size:.92rem;line-height:1.65}
+/* En computadora la sección completa cabe en una pantalla: los espacios dependen del alto (svh) */
+@media(min-width:1024px){
+.beneficios{min-height:100svh;padding-block:calc(4.5rem + clamp(1rem,3.5svh,3rem)) clamp(1rem,3.5svh,3rem);scroll-margin-top:-4.5rem;gap:clamp(2rem,4.5vw,5rem)}
+.beneficios-cab img{flex:1 1 auto;height:0;min-height:0;aspect-ratio:auto;width:100%;margin:0;padding-top:1.5rem;object-fit:contain;object-position:50% 100%}
+.beneficios-lista li{padding:clamp(.8rem,2.7svh,2.2rem) 1.4rem}
+.beneficios-lista svg{width:clamp(2.1rem,5svh,2.9rem)}
+.beneficios-lista h3{font-size:1.28rem;margin:clamp(.5rem,1.7svh,1.3rem) 0 .4rem}.beneficios-lista p{font-size:.88rem;line-height:1.55}
+}
+@media(min-width:1024px) and (max-width:1199px){.beneficios{grid-template-columns:minmax(0,3fr) minmax(0,9fr);gap:2rem}}
+/* Pantallas bajas: el icono pasa al lado del texto */
+@media(min-width:1024px) and (max-height:780px){
+.beneficios-lista li{display:grid;grid-template-columns:auto 1fr;gap:.9rem;padding-inline:1rem}.beneficios-lista svg{width:1.9rem}.beneficios-lista h3{font-size:1.18rem;margin-top:.15rem}.beneficios-lista p{font-size:.84rem;line-height:1.5}
+}

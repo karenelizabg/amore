@@ -1,0 +1,8 @@
+/* Preguntas */
+.preguntas{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:2.5rem clamp(2rem,6vw,7rem);padding-top:0;scroll-margin-top:3.5rem}
+@media(min-width:861px){.preguntas h2{position:sticky;top:7rem;align-self:start}}
+.faq{border-top:1px solid var(--linea)}.faq-item{border-bottom:1px solid var(--linea)}.faq h3{font:inherit}
+.faq button{display:flex;width:100%;align-items:center;justify-content:space-between;gap:1.5rem;text-align:left;padding:1.45rem 0;font:400 clamp(1.25rem,1.6vw,1.45rem)/1.35 var(--titulo)}
+.faq i{position:relative;flex:none;width:1.1rem;height:1.1rem;margin-right:.3rem}.faq i::before,.faq i::after{content:"";position:absolute;left:0;right:0;top:50%;height:1px;background:currentColor;transition:rotate .5s var(--curva)}.faq i::after{rotate:90deg}.abierta i::after{rotate:0deg}
+.faq-resp{display:grid;grid-template-rows:0fr;visibility:hidden;transition:grid-template-rows .5s var(--curva),visibility .5s}.abierta .faq-resp{grid-template-rows:1fr;visibility:visible}
+.faq-resp>div{overflow:hidden}.faq-resp p{max-width:38rem;padding-bottom:1.7rem;color:var(--suave)}

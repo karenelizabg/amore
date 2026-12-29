@@ -1,0 +1,16 @@
+/* Eventos */
+.eventos{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(2.5rem,6vw,6.5rem);align-items:center}
+/* Mesa de papelería: todo se mide en cqw, así la composición escala completa */
+.mesa{display:block;width:min(100%,38rem,calc((100svh - 9rem)*0.909));height:auto;margin-inline:auto}
+.eventos-texto h2{font-weight:400;font-size:clamp(2rem,3.3vw,2.9rem);line-height:1.15;text-align:left}
+.eventos-texto h2 em{font-style:italic}
+.eventos-texto h2,.eventos-intro,.eventos-lista{max-width:33rem}.eventos-intro{text-align:left}
+.eventos-lista .eventos-mas{justify-content:flex-start;text-align:left}
+.eventos-intro{margin-top:1.4rem;color:var(--suave);font-size:1.05rem}
+/* Tipos de evento como etiquetas, en dos columnas */
+.eventos-lista{display:grid;grid-template-columns:1fr 1fr;gap:.7rem;margin-top:2rem;max-width:33rem}
+.eventos-lista li{display:flex;align-items:center;justify-content:center;min-height:3.25rem;padding:.55rem 1rem;border:1px solid var(--vino);border-radius:2rem;text-align:center;text-wrap:balance}
+.eventos-lista b{font:400 .95rem/1.35 var(--texto);color:var(--vino)}
+.eventos-lista .eventos-mas{grid-column:1/-1;border:0;min-height:0;margin-top:.9rem;padding:0;font:italic 400 1.1rem/1.4 'Source Serif 4',Georgia,serif;color:var(--suave)}
+/* En computadora la sección se ve completa en una pantalla */
+@media(min-width:861px){.eventos{padding-block:clamp(3.5rem,8svh,6rem);grid-template-columns:repeat(2,minmax(0,33rem));justify-content:center;column-gap:clamp(3rem,6vw,6rem)}.eventos .suite{width:min(100% - 3rem,max(22rem,(100svh - 11.5rem)*.847))}}
