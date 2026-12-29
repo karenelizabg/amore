@@ -2,39 +2,39 @@
    AMORE · Experiencia en celular (hasta 680 px)
    Se carga al final y solo afecta a pantallas chicas.
    ───────────────────────────────────────────── */
-.puntos{display:none}
+.carrusel-mandos{display:none}
 
 @media(max-width:680px){
 :root{--aire:6.5rem;--margen:1.5rem}
 h2{font-size:clamp(2rem,8.9vw,2.6rem);line-height:1.15}
 
-/* ── Navegación ── */
+/* ── Encabezado: redes debajo del logotipo ── */
 .nav.fija{background:var(--marfil)}
-.nav-cotizar{display:none}
-.nav-in{display:grid;grid-template-columns:1fr auto 1fr}.nav .marca{grid-column:2}.nav-boton{grid-column:3;justify-self:end}
-#menu{align-items:center;text-align:center;gap:.9rem}
+.nav-in{flex-direction:column;gap:.1rem}
+.nav .nav-cotizar{display:none}
+.nav .redes{max-height:2.75rem;transition:max-height .4s,opacity .3s,visibility .4s}
+.nav.fija .redes{max-height:0;opacity:0;visibility:hidden}
 
 /* ── Portada ── */
-.hero{display:flex;flex-direction:column;gap:0;min-height:100svh;padding:5.5rem var(--margen) 3.5rem;text-align:center;justify-content:center}
+.hero{display:flex;flex-direction:column;gap:0;min-height:100svh;padding:7.5rem var(--margen) 3.5rem;text-align:center;justify-content:center}
 .hero-texto{display:contents}
 .hero::before{--rumbo:linear-gradient(rgba(0,0,0,.3) 24%,rgba(0,0,0,.9) 36%,rgba(0,0,0,.9) 62%,rgba(0,0,0,.3) 76%)}
 h1{order:1;font-size:clamp(1.8rem,9.4vw,3.3rem);line-height:1.1;margin:.4rem 0 1.5rem}
-.mesa{order:2;flex:none;width:min(100% + .8rem,25rem,(100svh - 21.8rem)*0.909);align-self:center;margin:0 -.4rem}
+.mesa{order:2;flex:none;width:min(100% + .8rem,25rem,(100svh - 23.8rem)*0.909);align-self:center;margin:0 -.4rem}
 .hero-sub{order:3;margin:2rem auto 0;max-width:none;font-size:clamp(1rem,4.7vw,1.3rem);text-wrap:balance}
-.acciones{order:4;justify-content:center;width:100%;margin-top:1.7rem}.acciones .boton{width:auto;min-width:15rem}.acciones .enlace{display:none}
+.acciones{order:4;justify-content:center;width:100%;margin-top:1.7rem}.acciones .boton{width:auto;min-width:15rem}
 
-/* ── Eventos: sobre claro con celulares, sobre vino ── */
-.eventos{display:block;position:relative;padding:0 0 6.5rem;background:#4b2028;color:var(--marfil);text-align:center}
-.eventos{padding-top:4rem}.suite{--solapa:#c9b09e;--lado:#d3bcab;--frente:#e0ccbd;width:min(100% - 2.4rem,24rem);margin-inline:auto}
-.suite::before{background:rgba(245,240,233,.09)}.eventos .suite{width:min(100% - 4.6rem,22rem)}
+/* ── Eventos: el mismo beige que en computadora ── */
+.eventos{display:block;overflow-x:clip;padding:4rem 0 6.5rem;text-align:center}
+.suite{width:min(100% - 2.4rem,24rem);margin-inline:auto}.eventos .suite{width:min(100% - 4.6rem,22rem)}
 .eventos-texto{display:block;margin-top:2.8rem;padding:0 var(--margen);text-align:left}
-.eventos-intro{color:rgba(245,240,233,.84);max-width:24rem;margin:1.3rem auto 0}
+.eventos-intro{max-width:24rem;margin:1.3rem auto 0}
 .eventos-lista{margin:2.4rem auto 0;gap:.6rem;max-width:24rem}
-.eventos-lista li{padding:.5rem .3rem;border-color:rgba(196,154,131,.7)}.eventos-lista b{font-size:.82rem;color:var(--marfil)}.eventos-lista .eventos-mas{padding:0;color:rgba(245,240,233,.72);font-size:1.05rem}
+.eventos-lista li{padding:.5rem .3rem}
+.eventos-lista .eventos-mas{padding:0}
 
 /* ── Galería: una invitación a la vez ── */
 .galeria{padding-inline:0;overflow:clip}.galeria::before{transition:background-color .9s}
-.galeria.con-tono::before{background-color:var(--tono)}
 .galeria-cab{display:block;text-align:center;padding:0 var(--margen)}.filtros{display:none}
 .rejilla{gap:0;margin:2.4rem 0 0;padding:1rem 18.5vw 1.5rem;scroll-padding-inline:0}
 .rejilla li{flex:0 0 63vw;scroll-snap-align:center;scroll-snap-stop:always}
@@ -43,7 +43,10 @@ h1{order:1;font-size:clamp(1.8rem,9.4vw,3.3rem);line-height:1.1;margin:.4rem 0 1
 .pieza-pie{display:block;border:0;padding:0;margin-top:2rem;opacity:calc(1 - var(--d,0)*1.600)}
 .pieza-nombre{display:block;font-size:1.75rem;line-height:1.2}.pieza-tipo{display:block;font-size:.86rem;color:#684a4f;margin-top:.45rem}
 .pieza-nota{display:inline-block;margin-top:1.2rem;padding-bottom:.3rem;border-bottom:1px solid var(--vino);font-size:.9rem;font-weight:500;color:var(--vino);opacity:calc(1 - var(--d,0)*1.600)}
-.puntos{display:flex;justify-content:center;gap:.6rem;margin-top:.8rem}
+.carrusel-mandos{display:flex;align-items:center;justify-content:center;gap:1rem;margin-top:.8rem}
+.carrusel-mandos button{display:grid;place-items:center;width:2.75rem;height:2.75rem;border:1px solid var(--vino);border-radius:50%;color:var(--vino)}
+.carrusel-mandos button:first-child svg{rotate:180deg}.carrusel-mandos .flecha{width:1.3rem}
+.puntos{display:flex;justify-content:center;gap:.6rem}
 .puntos i{width:.42rem;height:.42rem;border-radius:9px;background:var(--vino);opacity:.25;transition:width .5s var(--curva),opacity .5s}.puntos i.es{width:1.7rem;opacity:1}
 
 /* ── Vista previa: la invitación llena la pantalla ── */
@@ -97,7 +100,7 @@ h1{order:1;font-size:clamp(1.8rem,9.4vw,3.3rem);line-height:1.1;margin:.4rem 0 1
 /* ── Preguntas y pie ── */
 .preguntas h2{text-align:center}.faq,.faq-item{border-color:rgba(196,154,131,.4)}.faq button{padding:1.35rem 0}
 .pie{text-align:center;padding-top:7rem}.pie-titulo{font-size:clamp(2.4rem,11vw,3.2rem)}
-.pie-base{flex-direction:column;border:0;gap:2.2rem}.pie nav{width:auto;gap:.2rem 1.8rem}
+.pie-base{flex-direction:column;border:0;gap:2.2rem}
 
 /* ── Movimiento al desplazar ── */
 .por-ver{translate:0 2.6rem;filter:blur(5px)}.por-ver.visto{filter:none;transition:opacity 1.1s var(--curva),translate 1.2s var(--curva),filter .9s}
@@ -122,8 +125,10 @@ h2,.eventos-texto h2,.precios-cab h2,.pie-titulo{font-size:var(--t2);line-height
 
 /* La textura de la portada, muy tenue, en las secciones dos y tres */
 .eventos{position:relative;isolation:isolate}
-.eventos::before,.galeria::after{content:"";position:absolute;inset:0 calc(50% - 50vw);z-index:-1;pointer-events:none;background:url(../img/textura-flores.webp?v=60) center top/1500px auto;opacity:.3;-webkit-mask:linear-gradient(transparent,#000 8%,#000 92%,transparent);mask:linear-gradient(transparent,#000 8%,#000 92%,transparent)}
-@media(max-width:680px){.eventos::before{opacity:.07;background-size:900px auto}.galeria::after{background-size:900px auto}}
+.eventos::before{content:"";position:absolute;inset:0 calc(50% - 50vw);z-index:-1;pointer-events:none;background:url(/img/textura-flores.webp?v=60) center top/1500px auto;opacity:.3;-webkit-mask:linear-gradient(transparent,#000 8%,#000 92%,transparent);mask:linear-gradient(transparent,#000 8%,#000 92%,transparent)}
+@media(max-width:680px){.eventos::before{opacity:.07;background-size:900px auto}}
 
-/* Inspírate: color liso, sin textura */
-.galeria::after{display:none}
+/* Inspírate: beige claro y liso (en celular toma un poco del tono de cada diseño) */
+.galeria::before{background-color:#ebe4da}
+@media(max-width:680px){.galeria.con-tono::before{background-color:color-mix(in srgb,var(--tono) 55%,#f4f1ea)}}
+@media(max-width:680px){.carrusel-mandos button:disabled{opacity:.35;cursor:default}}

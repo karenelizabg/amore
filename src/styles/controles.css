@@ -1,0 +1,12 @@
+/* Redes sociales */
+.redes{display:flex;gap:.2rem;margin:0;padding:0;list-style:none}
+.redes a,.redes span{display:grid;place-items:center;width:2.75rem;height:2.75rem;border-radius:50%;transition:background .3s}
+.redes a:hover{background:rgba(196,154,131,.25)}
+.redes svg{width:1.25rem;height:1.25rem;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.pie .redes{justify-content:center}
+
+/* Botones para moverse entre secciones */
+.mover-seccion{position:fixed;right:max(.6rem,env(safe-area-inset-right));bottom:max(.8rem,env(safe-area-inset-bottom));z-index:15;display:flex;flex-direction:column;gap:.5rem}
+.mover-seccion button{display:grid;place-items:center;width:2.75rem;height:2.75rem;border:1px solid var(--vino);border-radius:50%;background:var(--marfil);color:var(--vino);box-shadow:0 6px 18px -8px rgba(75,32,40,.45)}
+.mover-seccion button[aria-disabled=true]{opacity:.35;cursor:default}
+.mover-seccion svg{width:1.1rem;height:1.1rem;fill:none;stroke:currentColor;stroke-width:1.5}

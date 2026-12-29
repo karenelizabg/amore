@@ -1,0 +1,6 @@
+/* Pie */
+.pie{position:relative;overflow:hidden;background:#5a2a33 url(/img/papel.webp) center/420px;background-blend-mode:multiply;color:var(--marfil);padding:clamp(4.5rem,8vw,7.5rem) var(--margen) 2rem}
+.pie-flor{position:absolute;right:-2rem;top:-3rem;width:clamp(12rem,27vw,25rem);rotate:200deg;opacity:.5;pointer-events:none}
+.pie-cta,.pie-base{position:relative;max-width:1400px;margin:auto}
+.pie-titulo{font:400 clamp(2.6rem,5.4vw,4.75rem)/1.1 var(--titulo);letter-spacing:-.01em;margin-bottom:2.4rem}
+.pie-base{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1.5rem 2.5rem;margin-top:clamp(4rem,7vw,6.5rem);padding-top:1.8rem;border-top:1px solid rgba(245,240,233,.22);font-size:.9rem}

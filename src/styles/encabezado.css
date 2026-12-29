@@ -1,0 +1,9 @@
+/* Encabezado: logotipo, redes sociales y botón de cotizar */
+.nav{position:fixed;inset:0 0 auto;z-index:20;transition:background .4s,box-shadow .4s}
+.nav.fija{background:rgba(248,244,238,.97);box-shadow:0 1px 0 rgba(75,32,40,.1)}
+.nav-in{display:flex;align-items:center;justify-content:space-between;gap:1.2rem;max-width:1560px;margin:auto;padding:.9rem var(--margen);transition:padding .5s var(--curva)}
+.marca{display:flex;align-items:center;gap:.8rem;text-decoration:none;position:relative;z-index:2}
+.marca img{width:2.1rem}.nav .marca img{width:2.4rem}.marca span{font:500 1.22rem/1 var(--logo);letter-spacing:.2em;text-transform:uppercase}
+.nav-acciones{display:flex;align-items:center;gap:1.2rem}
+.nav-cotizar{min-height:2.6rem;padding:.55rem 1.3rem;font-size:.86rem}
+@media(min-width:1024px){.nav-in{padding-block:1.35rem}.nav.fija .nav-in{padding-block:.75rem}}

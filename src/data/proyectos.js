@@ -1,22 +1,24 @@
 /* ─────────────────────────────────────────────
    AMORE · Galería de invitaciones
 
-   PARA PONER TU ENLACE
-   Pega la dirección completa en `url`, entre las comillas:
-
-     url: 'https://www.tusitio.com/mi-invitacion',
-
-   La card mostrará la invitación interactiva y el botón
-   «Abrir invitación».
-
    PARA AGREGAR OTRA CARD
    Copia un bloque completo { … }, pégalo al final y edítalo.
-   · imagen: captura vertical de celular (640 × 1397 px aprox.)
+   · url: dirección de la invitación interactiva ('' si solo hay portada)
+   · imagen: captura vertical de celular en public/img/proyectos (640 × 1397 px aprox.)
    · tono: color suave que toma el fondo de la galería en celular
-   · categoria: 'bodas' | 'xv' | 'bautizos' | 'baby' | 'comunion' | 'cumple'
+   · categoria: una de las claves de CATEGORIAS
    El filtro de cada categoría aparece solo cuando tiene cards.
    ───────────────────────────────────────────── */
-window.AMORE_PROYECTOS = [
+export const CATEGORIAS = {
+  bodas: { nombre: 'Boda', filtro: 'Bodas' },
+  xv: { nombre: 'XV años' },
+  bautizos: { nombre: 'Bautizo', filtro: 'Bautizos' },
+  baby: { nombre: 'Baby shower' },
+  comunion: { nombre: 'Primera comunión' },
+  cumple: { nombre: 'Cumpleaños' },
+};
+
+export const PROYECTOS = [
   {
     nombre: 'Nardo',
     categoria: 'bodas',
