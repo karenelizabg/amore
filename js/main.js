@@ -41,7 +41,6 @@
   rejilla.innerHTML = P.map((p, i) => `<li data-cat="${esc(p.categoria)}"><button type="button" class="pieza" data-i="${i}" aria-haspopup="dialog">
       <span class="pieza-fondo" aria-hidden="true">${celular(invitacion(p, 'portada'))}</span>
       <span class="pieza-pie"><span class="pieza-nombre">${esc(p.nombre)}</span>${CATS[p.categoria] === p.nombre ? '' : `<span class="pieza-tipo">${esc(CATS[p.categoria] || p.categoria)}</span>`}</span>
-      <span class="pieza-desc">${esc(p.descripcion || '')}</span>
       <span class="pieza-nota">${p.url ? 'Ver invitación interactiva' : p.muestra ? 'Diseño de muestra' : 'Ver portada'}</span></button></li>`).join('');
   const usadas = Object.keys(CATS).filter((c) => P.some((p) => p.categoria === c));
   $('.filtros').innerHTML = ['todas', ...usadas].map((c) => `<button type="button" data-filtro="${c}" aria-pressed="${c === 'todas'}">${c === 'todas' ? 'Todas' : PLURAL[c] || CATS[c]}</button>`).join('');
@@ -123,10 +122,6 @@
     const si = b.getAttribute('aria-expanded') !== 'true';
     $$('.faq button').forEach((o) => { const v = o === b && si; o.setAttribute('aria-expanded', v); o.closest('.faq-item').classList.toggle('abierta', v); });
   }));
-
-  /* En celular la Completa se desliza sobre la Básica solo cuando esta ya se vio entera */
-  const basica = $('.tarjeta');
-  new ResizeObserver(() => basica.style.setProperty('--alto', basica.offsetHeight + 'px')).observe(basica);
 
   /* Iconos que se dibujan al aparecer (celular) */
   $$('.beneficios-lista li').forEach((li) => { li.classList.add('traza'); $$('svg *', li).forEach((n) => n.setAttribute('pathLength', 1)); });

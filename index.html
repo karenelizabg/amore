@@ -13,10 +13,13 @@
 <link rel="icon" type="image/png" href="img/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=DM+Sans:opsz,wght@9..40,400;9..40,500&family=Pinyon+Script&display=swap">
-<link rel="stylesheet" href="css/estilos.css?v=17">
-<link rel="stylesheet" href="css/invitaciones.css?v=17">
-<link rel="stylesheet" href="css/movil.css?v=17">
+<!-- Tipografía de la marca: Libre Caslon Display (títulos) y Manrope (todo lo demás) -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=Manrope:wght@400;500&display=swap">
+<!-- Solo para el logotipo (Cinzel) y las invitaciones de muestra dentro de los celulares -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=DM+Sans:opsz,wght@9..40,500&family=Pinyon+Script&display=swap">
+<link rel="stylesheet" href="css/estilos.css?v=30">
+<link rel="stylesheet" href="css/invitaciones.css?v=30">
+<link rel="stylesheet" href="css/movil.css?v=30">
 <script>
 /* En celular la página empieza como un sobre cerrado (no aparece si se llega a una sección ni con movimiento reducido) */
 if (matchMedia('(max-width:680px) and (prefers-reduced-motion:no-preference)').matches && !location.hash) document.documentElement.classList.add('con-apertura');
@@ -27,7 +30,7 @@ if (matchMedia('(max-width:680px) and (prefers-reduced-motion:no-preference)').m
   <span class="ap-bolsa"></span><span class="ap-solapa"></span>
   <span class="ap-marca"><img src="img/logo-marfil.webp" alt="" width="345" height="420">Amore</span>
   <img class="ap-sello" src="img/sello-amore.webp" alt="" width="410" height="420">
-  <span class="ap-texto">Hay algo especial<br>para ti<small>Toca el sello para abrir</small></span>
+  <span class="ap-texto">Hay algo especial para ti<small>Toca el sello para abrir</small></span>
 </button>
 <script>
 (function () {
@@ -63,11 +66,9 @@ if (matchMedia('(max-width:680px) and (prefers-reduced-motion:no-preference)').m
 <main id="contenido">
 <section class="hero" id="inicio">
   <div class="hero-texto">
-    <p class="etiqueta">Diseño digital personalizado</p>
-    <h1>Invitaciones digitales para <em>celebrar tu historia</em></h1>
+    <h1>Invitaciones digitales para celebrar tu historia</h1>
     <p class="hero-sub">Creamos invitaciones digitales únicas, diseñadas a tu medida y desarrolladas especialmente para tu evento.</p>
     <div class="acciones"><a class="boton" href="#invitaciones">Ver invitaciones</a><a class="enlace" href="#" data-wa="general">Cotizar por WhatsApp</a></div>
-    <p class="desde">Desde $600 MXN</p>
   </div>
   <div class="suite" role="img" aria-label="La invitación de boda de Kary y Marce y una de revelación de género, que salen de un sobre color vino sellado con el logotipo de Amore">
     <div class="sobre-solapa"><i></i></div>
@@ -81,7 +82,7 @@ if (matchMedia('(max-width:680px) and (prefers-reduced-motion:no-preference)').m
 <section class="eventos seccion" id="eventos">
   <div class="eventos-foto" data-aparece><img src="img/foto-boda.webp" alt="" width="1100" height="1369" loading="lazy"></div>
   <div class="eventos-texto">
-    <h2 data-aparece>Cada celebración tiene <em>su propia historia</em></h2>
+    <h2 data-aparece>Cada celebración tiene su propia historia</h2>
     <p class="eventos-intro">Diseñamos invitaciones para todo tipo de eventos.</p>
     <ul class="eventos-lista"><li><b>Bodas</b></li><li><b>XV años</b></li><li><b>Eventos religiosos</b></li><li><b>Baby showers y gender reveal</b></li><li><b>Cumpleaños</b></li><li><b>Otros eventos especiales</b></li></ul>
   </div>
@@ -89,7 +90,7 @@ if (matchMedia('(max-width:680px) and (prefers-reduced-motion:no-preference)').m
 
 <section class="galeria seccion" id="invitaciones">
   <div class="galeria-cab" data-aparece>
-    <h2>Inspírate con <em>nuestros diseños</em></h2>
+    <h2>Inspírate con nuestros diseños</h2>
     <div class="filtros" role="group" aria-label="Filtrar por categoría"></div>
   </div>
   <p class="oculto" id="galeria-estado" aria-live="polite"></p>
@@ -99,7 +100,7 @@ if (matchMedia('(max-width:680px) and (prefers-reduced-motion:no-preference)').m
 
 <section class="beneficios seccion" id="beneficios">
   <div class="beneficios-cab" data-aparece>
-    <h2>Mucho más que <em>una invitación</em></h2>
+    <h2>Mucho más que una invitación</h2>
     <p>Todo lo que tus invitados necesitan saber, en una pieza que da gusto abrir.</p>
     <img src="img/alcatraces.webp" alt="" loading="lazy" width="520" height="900">
   </div>
@@ -107,10 +108,27 @@ if (matchMedia('(max-width:680px) and (prefers-reduced-motion:no-preference)').m
 </section>
 
 <section class="precios seccion" id="precios">
-  <h2 data-aparece>Encuentra tu <em>invitación ideal</em></h2>
-  <div class="tarjetas">
-    <article class="tarjeta" data-aparece><h3>Invitación Web Básica</h3><p class="precio">$600 <small>MXN</small><span class="precio-nota">Precio base</span></p><p class="tarjeta-texto">Una invitación digital hecha a tu estilo, con todo lo necesario para compartir los detalles de tu evento.</p><ul><li>Diseño personalizado</li><li>Fecha, hora y ubicación del evento</li><li>Cuenta regresiva</li><li>Botón de acceso a Google Maps</li><li>Galería de fotografías</li><li>Confirmación de asistencia por WhatsApp</li><li>Música de fondo</li><li>PDF de recuerdo</li></ul><a class="boton boton--linea" href="#" data-wa="paquete" data-nombre="Invitación Web Básica ($600 MXN)">Cotizar la Básica por WhatsApp</a></article>
-    <article class="tarjeta tarjeta--vino" data-aparece><h3>Invitación Web Completa</h3><p class="precio">$800 <small>MXN</small></p><p class="tarjeta-texto">Una experiencia más personalizada, con detalles interactivos para hacer de tu invitación algo aún más especial.</p><ul><li>Todo lo incluido en la versión básica</li><li>Diseño más elaborado y detallado</li><li>Animaciones y transiciones</li><li>Galería de fotografías ampliada</li><li>Formulario personalizado para confirmar asistencia (RSVP)</li><li>Pases de invitados</li><li>Mesa de regalos</li><li>Código de vestimenta</li><li>Música de fondo personalizada</li><li>Secciones adicionales adaptadas a tu evento</li><li>PDF de recuerdo</li></ul><a class="boton boton--marfil" href="#" data-wa="paquete" data-nombre="Invitación Web Completa ($800 MXN)">Cotizar la Completa por WhatsApp</a></article>
+  <div class="comparador" data-aparece>
+    <h2>Encuentra tu invitación ideal</h2>
+    <div class="tabla"><i class="c-panel"></i><i class="c-col"></i><i class="c-col c-col--vino"></i>
+    <table>
+      <thead><tr><td></td><th scope="col"><span class="precio">$600 <small>MXN</small></span><span class="paquete">Básica</span></th><th scope="col"><span class="precio">$800 <small>MXN</small></span><span class="paquete">Premium</span></th></tr></thead>
+      <tbody>
+        <tr class="en-palabras"><th scope="row">Diseño</th><td>Personalizado</td><td>Premium, a mayor detalle</td></tr>
+        <tr><th scope="row">Fecha, hora y ubicación del evento</th><td><svg class="marca-si" viewBox="0 0 16 16" aria-hidden="true"><path d="m3 8.500 3.300 3.300L13 4.700"/></svg><span class="oculto">Incluido</span></td><td><svg class="marca-si" viewBox="0 0 16 16" aria-hidden="true"><path d="m3 8.500 3.300 3.300L13 4.700"/></svg><span class="oculto">Incluido</span></td></tr>
+        <tr><th scope="row">Cuenta regresiva</th><td><svg class="marca-si" viewBox="0 0 16 16" aria-hidden="true"><path d="m3 8.500 3.300 3.300L13 4.700"/></svg><span class="oculto">Incluido</span></td><td><svg class="marca-si" viewBox="0 0 16 16" aria-hidden="true"><path d="m3 8.500 3.300 3.300L13 4.700"/></svg><span class="oculto">Incluido</span></td></tr>
+        <tr><th scope="row">Botón de acceso a Google Maps</th><td><svg class="marca-si" viewBox="0 0 16 16" aria-hidden="true"><path d="m3 8.500 3.300 3.300L13 4.700"/></svg><span class="oculto">Incluido</span></td><td><svg class="marca-si" viewBox="0 0 16 16" aria-hidden="true"><path d="m3 8.500 3.300 3.300L13 4.700"/></svg><span class="oculto">Incluido</span></td></tr>
+        <tr><th scope="row">Galería de fotografías</th><td><svg class="marca-si" viewBox="0 0 16 16" aria-hidden="true"><path d="m3 8.500 3.300 3.300L13 4.700"/></svg><span class="oculto">Incluido</span></td><td><svg class="marca-si" viewBox="0 0 16 16" aria-hidden="true"><path d="m3 8.500 3.300 3.300L13 4.700"/></svg><span class="oculto">Incluido</span></td></tr>
+        <tr><th scope="row">Confirmación de asistencia por WhatsApp</th><td><svg class="marca-si" viewBox="0 0 16 16" aria-hidden="true"><path d="m3 8.500 3.300 3.300L13 4.700"/></svg><span class="oculto">Incluido</span></td><td><svg class="marca-si" viewBox="0 0 16 16" aria-hidden="true"><path d="m3 8.500 3.300 3.300L13 4.700"/></svg><span class="oculto">Incluido</span></td></tr>
+        <tr><th scope="row">Música de fondo</th><td><svg class="marca-si" viewBox="0 0 16 16" aria-hidden="true"><path d="m3 8.500 3.300 3.300L13 4.700"/></svg><span class="oculto">Incluido</span></td><td><svg class="marca-si" viewBox="0 0 16 16" aria-hidden="true"><path d="m3 8.500 3.300 3.300L13 4.700"/></svg><span class="oculto">Incluido</span></td></tr>
+        <tr><th scope="row">Animaciones y transiciones</th><td><svg class="marca-si" viewBox="0 0 16 16" aria-hidden="true"><path d="m3 8.500 3.300 3.300L13 4.700"/></svg><span class="oculto">Incluido</span></td><td><svg class="marca-si" viewBox="0 0 16 16" aria-hidden="true"><path d="m3 8.500 3.300 3.300L13 4.700"/></svg><span class="oculto">Incluido</span></td></tr>
+        <tr><th scope="row">PDF de recuerdo</th><td><svg class="marca-si" viewBox="0 0 16 16" aria-hidden="true"><path d="m3 8.500 3.300 3.300L13 4.700"/></svg><span class="oculto">Incluido</span></td><td><svg class="marca-si" viewBox="0 0 16 16" aria-hidden="true"><path d="m3 8.500 3.300 3.300L13 4.700"/></svg><span class="oculto">Incluido</span></td></tr>
+        <tr><th scope="row">Formulario personalizado para confirmar asistencia (RSVP)</th><td><svg class="marca-no" viewBox="0 0 16 16" aria-hidden="true"><path d="m4.500 4.500 7 7M11.500 4.500l-7 7"/></svg><span class="oculto">No incluido</span></td><td><svg class="marca-si" viewBox="0 0 16 16" aria-hidden="true"><path d="m3 8.500 3.300 3.300L13 4.700"/></svg><span class="oculto">Incluido</span></td></tr>
+        <tr><th scope="row">Pases de invitados</th><td><svg class="marca-no" viewBox="0 0 16 16" aria-hidden="true"><path d="m4.500 4.500 7 7M11.500 4.500l-7 7"/></svg><span class="oculto">No incluido</span></td><td><svg class="marca-si" viewBox="0 0 16 16" aria-hidden="true"><path d="m3 8.500 3.300 3.300L13 4.700"/></svg><span class="oculto">Incluido</span></td></tr>
+        <tr><th scope="row">Mesa de regalos</th><td><svg class="marca-no" viewBox="0 0 16 16" aria-hidden="true"><path d="m4.500 4.500 7 7M11.500 4.500l-7 7"/></svg><span class="oculto">No incluido</span></td><td><svg class="marca-si" viewBox="0 0 16 16" aria-hidden="true"><path d="m3 8.500 3.300 3.300L13 4.700"/></svg><span class="oculto">Incluido</span></td></tr>
+        <tr><th scope="row">Código de vestimenta</th><td><svg class="marca-no" viewBox="0 0 16 16" aria-hidden="true"><path d="m4.500 4.500 7 7M11.500 4.500l-7 7"/></svg><span class="oculto">No incluido</span></td><td><svg class="marca-si" viewBox="0 0 16 16" aria-hidden="true"><path d="m3 8.500 3.300 3.300L13 4.700"/></svg><span class="oculto">Incluido</span></td></tr>
+      </tbody>
+    </table></div>
   </div>
   <div class="ajuste" data-aparece><p class="ajuste-titulo">Cada cotización se ajusta a tu proyecto</p><p>Algunas invitaciones llevan más detalles, funciones personalizadas o un diseño más exclusivo, y el precio se adapta a lo que necesitas. Si buscas algo más sencillo, pregunta por nuestras plantillas ya existentes: tienen un costo menor.</p><a class="enlace" href="#" data-wa="plantillas">Preguntar por plantillas</a></div>
   <p class="entrega">Tiempo de entrega estimado: 4 a 5 días</p>
@@ -118,20 +136,20 @@ if (matchMedia('(max-width:680px) and (prefers-reduced-motion:no-preference)').m
 </section>
 
 <section class="proceso seccion" id="proceso">
-  <h2 data-aparece>¿Cómo <em>funciona?</em></h2>
+  <h2 data-aparece>¿Cómo funciona?</h2>
   <ol><li data-aparece><span aria-hidden="true">1</span><h3>Cuéntanos sobre tu evento.</h3><p>Te enviamos un brief: un formulario breve para reunir tu información, tus fotos y tu estilo.</p></li><li data-aparece><span aria-hidden="true">2</span><h3>Diseñamos tu invitación.</h3><p>Con tus respuestas le damos forma a la primera versión.</p></li><li data-aparece><span aria-hidden="true">3</span><h3>Revisa el primer borrador.</h3><p>Lo ves con calma y nos dices qué cambios quieres hacer.</p></li><li data-aparece><span aria-hidden="true">4</span><h3>Aprueba y recibe tu invitación.</h3><p>Te mandamos la vista previa final. Si todo está bien, pagas y te entregamos el enlace para compartir.</p></li></ol>
   <p class="proceso-nota">Tu invitación se envía a revisión máximo dos veces: el primer borrador y la vista previa final con tus cambios.</p>
 </section>
 
 <section class="preguntas seccion" id="preguntas">
-  <h2 data-aparece>Preguntas <em>frecuentes</em></h2>
-  <div class="faq"><div class="faq-item"><h3><button type="button" id="p0" aria-expanded="false" aria-controls="r0">¿Puedo personalizar los colores?<i aria-hidden="true"></i></button></h3><div class="faq-resp" id="r0" role="region" aria-labelledby="p0"><div><p>Sí. Los colores, las tipografías y los detalles se eligen contigo para que la invitación combine con tu evento.</p></div></div></div><div class="faq-item"><h3><button type="button" id="p1" aria-expanded="false" aria-controls="r1">¿El precio puede cambiar?<i aria-hidden="true"></i></button></h3><div class="faq-resp" id="r1" role="region" aria-labelledby="p1"><div><p>Sí. $600 MXN es el precio base y la cotización se ajusta a cada proyecto, según los detalles, la personalización y qué tan exclusivo sea el diseño. También puedes preguntar por plantillas ya existentes, que tienen un costo menor.</p></div></div></div><div class="faq-item"><h3><button type="button" id="p2" aria-expanded="false" aria-controls="r2">¿Cuánto tarda mi invitación?<i aria-hidden="true"></i></button></h3><div class="faq-resp" id="r2" role="region" aria-labelledby="p2"><div><p>El tiempo de entrega estimado es de 4 a 5 días.</p></div></div></div><div class="faq-item"><h3><button type="button" id="p3" aria-expanded="false" aria-controls="r3">¿Cuántas veces puedo revisarla?<i aria-hidden="true"></i></button></h3><div class="faq-resp" id="r3" role="region" aria-labelledby="p3"><div><p>Te la enviamos máximo dos veces. La primera es el borrador, para que nos digas tus cambios. La segunda es la vista previa final, ya corregida.</p></div></div></div><div class="faq-item"><h3><button type="button" id="p4" aria-expanded="false" aria-controls="r4">¿Cuándo se paga?<i aria-hidden="true"></i></button></h3><div class="faq-resp" id="r4" role="region" aria-labelledby="p4"><div><p>Cuando apruebas la vista previa final. Al recibir tu pago, te entregamos el enlace para compartir.</p></div></div></div><div class="faq-item"><h3><button type="button" id="p5" aria-expanded="false" aria-controls="r5">¿Cuánto tiempo permanece activa?<i aria-hidden="true"></i></button></h3><div class="faq-resp" id="r5" role="region" aria-labelledby="p5"><div><p>Tu invitación sigue en línea hasta 3 meses después de tu evento.</p></div></div></div><div class="faq-item"><h3><button type="button" id="p6" aria-expanded="false" aria-controls="r6">¿Puedo compartirla por WhatsApp?<i aria-hidden="true"></i></button></h3><div class="faq-resp" id="r6" role="region" aria-labelledby="p6"><div><p>Sí. Recibes un enlace que puedes enviar por WhatsApp a todos tus invitados y que se abre en cualquier celular.</p></div></div></div><div class="faq-item"><h3><button type="button" id="p7" aria-expanded="false" aria-controls="r7">¿Incluye confirmación de asistencia?<i aria-hidden="true"></i></button></h3><div class="faq-resp" id="r7" role="region" aria-labelledby="p7"><div><p>Sí. Tus invitados pueden confirmar por WhatsApp, o las respuestas pueden registrarse en un Excel para que lleves el control de tu lista. Próximamente tendremos también una plataforma de gestión de invitados.</p></div></div></div><div class="faq-item"><h3><button type="button" id="p8" aria-expanded="false" aria-controls="r8">¿Puedo agregar música?<i aria-hidden="true"></i></button></h3><div class="faq-resp" id="r8" role="region" aria-labelledby="p8"><div><p>Sí. Los dos paquetes incluyen música de fondo. En la Invitación Web Completa la personalizamos con la canción que tú elijas.</p></div></div></div><div class="faq-item"><h3><button type="button" id="p9" aria-expanded="false" aria-controls="r9">¿Incluye una versión PDF?<i aria-hidden="true"></i></button></h3><div class="faq-resp" id="r9" role="region" aria-labelledby="p9"><div><p>Sí. Ambos paquetes incluyen un PDF idéntico a tu invitación, para que lo guardes de recuerdo.</p></div></div></div></div>
+  <h2 data-aparece>Preguntas frecuentes</h2>
+  <div class="faq"><div class="faq-item"><h3><button type="button" id="p0" aria-expanded="false" aria-controls="r0">¿Puedo personalizar los colores?<i aria-hidden="true"></i></button></h3><div class="faq-resp" id="r0" role="region" aria-labelledby="p0"><div><p>Sí. Los colores, las tipografías y los detalles se eligen contigo para que la invitación combine con tu evento.</p></div></div></div><div class="faq-item"><h3><button type="button" id="p1" aria-expanded="false" aria-controls="r1">¿El precio puede cambiar?<i aria-hidden="true"></i></button></h3><div class="faq-resp" id="r1" role="region" aria-labelledby="p1"><div><p>Sí. $600 MXN es el precio base y la cotización se ajusta a cada proyecto, según los detalles, la personalización y qué tan exclusivo sea el diseño. También puedes preguntar por plantillas ya existentes, que tienen un costo menor.</p></div></div></div><div class="faq-item"><h3><button type="button" id="p2" aria-expanded="false" aria-controls="r2">¿Cuánto tarda mi invitación?<i aria-hidden="true"></i></button></h3><div class="faq-resp" id="r2" role="region" aria-labelledby="p2"><div><p>El tiempo de entrega estimado es de 4 a 5 días.</p></div></div></div><div class="faq-item"><h3><button type="button" id="p3" aria-expanded="false" aria-controls="r3">¿Cuántas veces puedo revisarla?<i aria-hidden="true"></i></button></h3><div class="faq-resp" id="r3" role="region" aria-labelledby="p3"><div><p>Te la enviamos máximo dos veces. La primera es el borrador, para que nos digas tus cambios. La segunda es la vista previa final, ya corregida.</p></div></div></div><div class="faq-item"><h3><button type="button" id="p4" aria-expanded="false" aria-controls="r4">¿Cuándo se paga?<i aria-hidden="true"></i></button></h3><div class="faq-resp" id="r4" role="region" aria-labelledby="p4"><div><p>Cuando apruebas la vista previa final. Al recibir tu pago, te entregamos el enlace para compartir.</p></div></div></div><div class="faq-item"><h3><button type="button" id="p5" aria-expanded="false" aria-controls="r5">¿Cuánto tiempo permanece activa?<i aria-hidden="true"></i></button></h3><div class="faq-resp" id="r5" role="region" aria-labelledby="p5"><div><p>Tu invitación sigue en línea hasta 3 meses después de tu evento.</p></div></div></div><div class="faq-item"><h3><button type="button" id="p6" aria-expanded="false" aria-controls="r6">¿Puedo compartirla por WhatsApp?<i aria-hidden="true"></i></button></h3><div class="faq-resp" id="r6" role="region" aria-labelledby="p6"><div><p>Sí. Recibes un enlace que puedes enviar por WhatsApp a todos tus invitados y que se abre en cualquier celular.</p></div></div></div><div class="faq-item"><h3><button type="button" id="p7" aria-expanded="false" aria-controls="r7">¿Incluye confirmación de asistencia?<i aria-hidden="true"></i></button></h3><div class="faq-resp" id="r7" role="region" aria-labelledby="p7"><div><p>Sí. Tus invitados pueden confirmar por WhatsApp, o las respuestas pueden registrarse en un Excel para que lleves el control de tu lista. Próximamente tendremos también una plataforma de gestión de invitados.</p></div></div></div><div class="faq-item"><h3><button type="button" id="p8" aria-expanded="false" aria-controls="r8">¿Puedo agregar música?<i aria-hidden="true"></i></button></h3><div class="faq-resp" id="r8" role="region" aria-labelledby="p8"><div><p>Sí. Los dos paquetes incluyen música de fondo. En la Premium la personalizamos con la canción que tú elijas.</p></div></div></div><div class="faq-item"><h3><button type="button" id="p9" aria-expanded="false" aria-controls="r9">¿Incluye una versión PDF?<i aria-hidden="true"></i></button></h3><div class="faq-resp" id="r9" role="region" aria-labelledby="p9"><div><p>Sí. Ambos paquetes incluyen un PDF idéntico a tu invitación, para que lo guardes de recuerdo.</p></div></div></div></div>
 </section>
 </main>
 
 <footer class="pie">
   <img class="pie-flor" src="img/nube-flor.webp" alt="" loading="lazy" width="560" height="1024">
-  <div class="pie-cta"><p class="pie-titulo">Cuéntanos <em>tu historia</em></p><a class="boton boton--marfil" href="#" data-wa="general">Cotizar por WhatsApp</a></div>
+  <div class="pie-cta"><p class="pie-titulo">Cuéntanos tu historia</p><a class="boton boton--marfil" href="#" data-wa="general">Cotizar por WhatsApp</a></div>
   <div class="pie-base"><a class="marca marca--marfil" href="#inicio" aria-label="Amore, volver al inicio"><img src="img/logo-marfil.webp" alt="" width="345" height="420"><span>Amore</span></a>
   <nav aria-label="Pie de página"><a href="#invitaciones">Invitaciones</a><a href="#beneficios">Beneficios</a><a href="#precios">Precios</a><a href="#preguntas">Preguntas frecuentes</a></nav>
   <p>© <span id="anio">2026</span> Amore</p></div>
@@ -148,9 +166,9 @@ if (matchMedia('(max-width:680px) and (prefers-reduced-motion:no-preference)').m
     </div>
   </div>
 </dialog>
-<script src="js/config.js?v=17"></script>
-<script src="js/proyectos.js?v=17"></script>
-<script src="js/invitaciones.js?v=17"></script>
-<script src="js/main.js?v=17"></script>
+<script src="js/config.js?v=30"></script>
+<script src="js/proyectos.js?v=30"></script>
+<script src="js/invitaciones.js?v=30"></script>
+<script src="js/main.js?v=30"></script>
 </body>
 </html>

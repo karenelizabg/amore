@@ -12,8 +12,8 @@ box-shadow:inset 0 0 0 calc(.9*var(--u)) #a8948a,inset 0 0 0 calc(1.25*var(--u))
 .en-vivo .phone-pantalla{padding-top:calc(14*var(--u))}
 .phone-scroll{height:100%;overflow-y:auto;scrollbar-width:none;overscroll-behavior:contain}.phone-scroll::-webkit-scrollbar{display:none}.phone-scroll:focus-visible{outline-offset:-4px}
 
-/* Base de las invitaciones */
-.inv{--ink:#4B2028;--fino:rgba(75,32,40,.25);min-height:100%;color:var(--ink);text-align:center;font-family:var(--titulo);background-size:100% auto;font-size:calc(5.4*var(--u));line-height:1.3}
+/* Base de las invitaciones. Cada diseño conserva sus propias fuentes, aparte de las de la landing. */
+.inv{--titulo:'Cormorant Garamond',Garamond,Georgia,serif;--texto:'DM Sans',system-ui,sans-serif;--detalle:'Cinzel',Georgia,serif;--ink:#4B2028;--fino:rgba(75,32,40,.25);min-height:100%;color:var(--ink);text-align:center;font-family:var(--titulo);background-size:100% auto;font-size:calc(5.4*var(--u));line-height:1.3}
 .i-portada{position:relative;height:calc(205.2*var(--u));overflow:hidden;display:flex;flex-direction:column;align-items:center;padding:calc(27*var(--u)) calc(7*var(--u)) calc(12*var(--u))}
 .i-portada img{max-width:none;pointer-events:none}
 .i-sobre{font:400 calc(4.1*var(--u))/1.3 var(--detalle);letter-spacing:.14em;text-transform:uppercase}
