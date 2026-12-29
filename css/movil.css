@@ -38,7 +38,6 @@ h2{font-size:clamp(2rem,8.9vw,2.6rem);line-height:1.15}
 .abre .hero h1{animation-delay:1.35s}.abre .hero-sub,.abre .acciones,.abre .nav{animation-delay:2.1s}
 @keyframes sube{from{opacity:0;transform:translateY(1.8rem)}to{opacity:1;transform:none}}
 .abre .mesa{animation:sube 1s 1.05s var(--curva) forwards}
-.abre .mesa-in>*{animation:posa 1.2s calc(1.25s + var(--o,0)*.13s) var(--curva) backwards}
 
 /* ── Navegación ── */
 .nav.fija{background:var(--marfil)}
@@ -50,7 +49,7 @@ h2{font-size:clamp(2rem,8.9vw,2.6rem);line-height:1.15}
 .hero{display:flex;flex-direction:column;gap:0;min-height:100svh;padding:5.5rem var(--margen) 3.5rem;text-align:center;justify-content:center}
 .hero-texto{display:contents}
 h1{order:1;font-size:clamp(2.15rem,9.8vw,2.9rem);line-height:1.12;margin:.4rem 0 1.5rem}
-.mesa{order:2;flex:none;width:min(100% + .8rem,25rem,(100svh - 19.5rem)/1.12);align-self:center;margin:0 -.4rem}
+.mesa{order:2;flex:none;width:min(100% + .8rem,25rem,(100svh - 19.5rem)*0.909);align-self:center;margin:0 -.4rem}
 .hero-sub{order:3;margin:2.2rem auto 0;max-width:21rem;font-size:1rem}
 .acciones{order:4;justify-content:center;width:100%;margin-top:1.7rem}.acciones .boton{width:auto;min-width:15rem}.acciones .enlace{display:none}
 
